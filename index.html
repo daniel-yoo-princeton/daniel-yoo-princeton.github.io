@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daniel Yoo Portfolio</title>
+<meta name="description" content="Daniel Yoo: mechanical & aerospace engineering portfolio. Astrographs, a strain-wave EQ mount, the Kestrel autonomous UAV, and astrophotography.">
+<meta property="og:title" content="Daniel Yoo Engineering Portfolio">
+<meta property="og:description" content="Telescopes, mounts and aircraft I designed, simulated, built and tested.">
+<meta property="og:image" content="https://danmon317.github.io/img/a_veilw.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* COMPOSITION
+   cover: name + intro over a faded Western Veil background; key figures; project index cards
+   every project: text header (number, role, title, result, 3 figures) -> two lead images at equal height,
+   uncropped, full colour -> record (left) | evidence (right) -> tools.  Text never sits on an image.
+   TYPE  Barlow (DIN-like, uppercase titles), Inter (reading), IBM Plex Mono (labels, figures)
+   COLOUR near-black stage, cool white ink, steel rules, one signal red for the figure that matters */
+:root{color-scheme:dark;--bg:#07080a;--panel:#0f1115;--plate:#0c0e12;--line:#1f242b;--line2:#2c323b;--ink:#eef0f3;--text:#b4bbc5;--mute:#8a929d;--dim:#5f6772;--sig:#e5484d;
+ --head:'Barlow',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace;--body:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--body);overflow-x:clip;-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--ink)}
+.wrap{max-width:1280px;margin:0 auto;padding-inline:max(5vw,18px)}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto 0;z-index:9;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:2px 26px;align-items:center;padding-block:14px}
+nav b{font:600 15px/1 var(--head);text-transform:uppercase;letter-spacing:.16em;margin-right:auto}
+nav a{color:var(--mute);text-decoration:none;font:500 12px/1 var(--mono);text-transform:uppercase;letter-spacing:.1em;padding:6px 0}
+nav a:hover,nav a:focus-visible{color:var(--ink)}
+
+h1,h2,h3,h4{font-family:var(--head);margin:0;font-weight:600;text-wrap:balance}
+h1{font-size:clamp(54px,8.4vw,124px);line-height:.9;text-transform:uppercase;letter-spacing:.005em}
+h2{font-size:clamp(32px,4.4vw,60px);line-height:.98;text-transform:uppercase;letter-spacing:.01em}
+h3{font:500 11.5px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.12em;color:var(--mute);margin-bottom:16px}
+
+/* cover */
+.hero{position:relative;isolation:isolate;padding-top:120px;overflow:hidden}
+.cvbg{position:absolute;top:0;right:0;bottom:0;width:min(74%,1500px);z-index:-1;pointer-events:none;
+ -webkit-mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.35) 22%,#000 55%),linear-gradient(to bottom,#000 58%,transparent 100%);
+ -webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.35) 22%,#000 55%),linear-gradient(to bottom,#000 58%,transparent 100%);mask-composite:intersect}
+.cvbg img{width:100%;height:100%;object-fit:cover;object-position:62% 30%;opacity:.92}
+.cvbg .pr{display:none}
+.cv{min-height:clamp(440px,64vh,660px);display:flex;flex-direction:column;justify-content:center;padding-bottom:28px}
+.cvt{max-width:560px}
+.credit{align-self:flex-end;margin:28px 0 0;font:400 11px/1.4 var(--mono);color:var(--mute);letter-spacing:.04em;opacity:.85}
+.eyebrow{font:500 12px/1 var(--mono);text-transform:uppercase;letter-spacing:.18em;color:var(--sig);margin:0 0 22px}
+.lede{font-size:clamp(17px,1.5vw,19px);color:var(--text);max-width:42ch;margin:26px 0 0;line-height:1.6}
+.lede b{color:var(--ink);font-weight:500}
+.contact{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border:1px solid var(--line2);color:var(--ink);text-decoration:none;font:500 13px/1 var(--mono);letter-spacing:.04em}
+.btn:hover,.btn:focus-visible{border-color:var(--ink)}
+.btn.main{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.avail{display:flex;align-items:center;gap:10px;font:500 12.5px/1.4 var(--mono);color:var(--text);margin:22px 0 0;letter-spacing:.02em}
+.avail i{width:8px;height:8px;border-radius:50%;background:#3ccf7a;box-shadow:0 0 0 4px rgba(60,207,122,.16);flex:none}
+.specs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(40px,5vw,72px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.specs div{padding:22px 20px 22px 0}
+.specs div+div{padding-left:20px;border-left:1px solid var(--line)}
+.specs b{display:block;font:600 clamp(26px,3vw,40px)/1 var(--head);letter-spacing:.01em;white-space:nowrap}
+.specs b.s{color:var(--sig)}
+.specs span{display:block;font:500 11.5px/1.4 var(--mono);color:var(--mute);margin-top:10px;text-transform:uppercase;letter-spacing:.06em;max-width:24ch}
+
+/* plates: images always whole, full colour, framed */
+figure{margin:0}
+.plate{background:rgb(19,22,27);border:1px solid var(--line);overflow:hidden}
+.plate img{width:100%}
+figcaption{font-size:13px;color:var(--mute);padding-top:10px;line-height:1.45}
+.cvi figcaption{text-align:right}
+
+/* index */
+.index{margin-top:clamp(56px,7vw,96px);padding-block:clamp(40px,5vw,64px);border-top:1px solid var(--line)}
+.index .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px 24px;margin-bottom:26px}
+.index .head p{margin:0;font:500 12px/1.4 var(--mono);color:var(--mute);text-transform:uppercase;letter-spacing:.08em}
+.cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);background:var(--panel);text-decoration:none;color:var(--ink);transition:border-color .2s}
+.card:hover,.card:focus-visible{border-color:var(--mute)}
+.card .th{aspect-ratio:16/10;background:rgb(19,22,27);position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.card .th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card .th img.fit{object-fit:contain}
+.card .tx{padding:16px 16px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cn{font:500 11px/1 var(--mono);color:var(--sig);letter-spacing:.14em}
+.card h3{font:600 19px/1.1 var(--head);color:var(--ink);text-transform:uppercase;letter-spacing:.02em;margin:0}
+.card p{margin:0;font-size:13.5px;color:var(--text);line-height:1.5;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.tags span{font:500 10.5px/1 var(--mono);color:var(--mute);border:1px solid var(--line2);padding:5px 7px;white-space:nowrap;letter-spacing:.03em}
+
+/* project */
+.proj{border-top:1px solid var(--line);padding-block:clamp(64px,8vw,120px)}
+.ph{margin-bottom:clamp(28px,3.4vw,40px)}
+.kick{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;font:500 12px/1.3 var(--mono);color:var(--mute);text-transform:uppercase;letter-spacing:.1em;margin-bottom:18px}
+.kick .n{color:var(--ink);border:1px solid var(--line2);padding:5px 8px}
+.kick em{font-style:normal;color:var(--sig)}
+.out{font-size:clamp(18px,1.7vw,21px);line-height:1.45;color:var(--ink);margin:16px 0 0;max-width:52ch}
+.stats{display:grid;grid-template-columns:repeat(3,max-content);gap:0;margin-top:26px}
+.stats div{padding:2px 40px 2px 0}
+.stats div+div{padding-left:40px;border-left:1px solid var(--line)}
+.stats b{display:block;font:600 clamp(22px,2.2vw,30px)/1 var(--head);white-space:nowrap}
+.stats b.s{color:var(--sig)}
+.stats span{display:block;font:500 10.5px/1.4 var(--mono);color:var(--mute);margin-top:9px;text-transform:uppercase;letter-spacing:.05em}
+.lead{display:grid;gap:14px;align-items:start}
+.lead .plate{border-color:var(--line2)}
+.cols{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,88px);align-items:start;margin-top:clamp(36px,4.4vw,56px)}
+.cols.solo{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.sum{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:10px 24px;margin:0 0 28px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+.sum dt{font:500 11px/1.9 var(--mono);color:var(--mute);text-transform:uppercase;letter-spacing:.12em}
+.sum dd{margin:0;font-size:16.5px;line-height:1.55;color:var(--ink)}
+.key li{border:0;padding:0 0 12px 18px;position:relative;font-size:15.5px;line-height:1.6;color:var(--text)}
+.key li::before{content:"";position:absolute;left:0;top:.72em;width:7px;height:1px;background:var(--mute)}
+.key li b{display:inline;font:600 15.5px/1.6 var(--body);text-transform:none;letter-spacing:0;color:var(--ink);margin:0}
+.brief{font-size:clamp(16.5px,1.4vw,18px);color:var(--text);line-height:1.65;margin:0 0 28px}
+.brief b{color:var(--ink);font-weight:500}
+ul{margin:0;padding:0;list-style:none}
+li{padding:14px 0;border-top:1px solid var(--line);color:var(--text);font-size:15px;line-height:1.6}
+li b{display:block;color:var(--ink);font:600 15px/1.3 var(--head);text-transform:uppercase;letter-spacing:.06em;margin-bottom:5px}
+.ev{display:grid;gap:22px}
+.box{border:1px solid var(--line);background:var(--panel);padding:20px 22px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.grid4{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.fgrid img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.kv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.kv div+div{border-left:1px solid var(--line);padding-left:14px}
+.kv b{display:block;font:600 24px/1 var(--head)}
+.kv span{display:block;font:500 10.5px/1.4 var(--mono);color:var(--mute);margin-top:8px;text-transform:uppercase;letter-spacing:.05em}
+.bars{display:grid;gap:16px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) 3.4em;gap:14px;align-items:end}
+.bar p{margin:0 0 8px;font-size:13.5px;color:var(--text);line-height:1.3}
+.bar i{display:block;height:6px;background:#3a414b}
+.bar.last i{background:var(--sig)}
+.bar b{font:600 28px/1 var(--head);text-align:right;white-space:nowrap}
+.bar.last b{color:var(--sig)}
+.note{font-size:12.5px;color:var(--dim);margin:16px 0 0}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.steps div{border-top:2px solid var(--line2);padding-top:12px}
+.steps div.win{border-color:var(--sig)}
+.steps b{display:block;font:600 14px/1.2 var(--head);text-transform:uppercase;letter-spacing:.04em;margin-bottom:6px}
+.steps span{display:block;font-size:13px;color:var(--text);line-height:1.45}
+.tchart{display:grid;gap:14px}
+.tg p{margin:0 0 6px;font:500 11.5px/1 var(--mono);color:var(--mute);letter-spacing:.04em}
+.tr{display:grid;grid-template-columns:2.2em minmax(0,1fr) 3.4em;gap:10px;align-items:center;margin-bottom:5px;font:500 11.5px/1 var(--mono);color:var(--dim)}
+.tr i{display:block;height:8px;background:#3a414b}
+.tr.s4 i{background:var(--sig)}
+.tr b{font:600 16px/1 var(--head);color:var(--ink);text-align:right;white-space:nowrap}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{text-align:left;font:500 10.5px/1.3 var(--mono);color:var(--mute);text-transform:uppercase;letter-spacing:.06em;padding:0 12px 10px 0;border-bottom:1px solid var(--line)}
+td{padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top;color:var(--text);line-height:1.45}
+td:first-child{color:var(--ink);width:46%}
+tr:last-child td{border-bottom:0}
+.used{margin:18px 0 0;font:500 12px/1.7 var(--mono);color:var(--mute);letter-spacing:.02em}
+.used b{font-weight:500;color:var(--dim);letter-spacing:.14em;text-transform:uppercase;margin-right:14px}
+
+/* teams + contact */
+.teams{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18em),1fr));gap:12px}
+.teams>div{border:1px solid var(--line);background:var(--panel);padding:24px}
+.teams h4{font-size:22px;line-height:1.1;text-transform:uppercase;letter-spacing:.02em;margin:0 0 6px}
+.teams p{margin:0 0 14px;font:500 11px/1.4 var(--mono);color:var(--mute);text-transform:uppercase;letter-spacing:.06em}
+.teams li{font-size:14.5px}
+.teams li:first-child{border-top:0;padding-top:4px}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14em),1fr));gap:28px;margin-top:48px;padding-top:28px;border-top:1px solid var(--line)}
+.tools h3{margin-bottom:10px}
+.tools p{margin:0;color:var(--text);font-size:14.5px}
+.cta{display:flex;flex-wrap:wrap;gap:24px 40px;justify-content:space-between;align-items:end;margin-top:clamp(64px,8vw,112px);padding-top:clamp(40px,5vw,64px);border-top:1px solid var(--line)}
+.cta p{margin:16px 0 0;color:var(--text);max-width:46ch}
+.cta .contact{margin:0}
+.runhead{display:none}
+
+@media(max-width:1000px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.cvbg{width:100%;-webkit-mask-image:linear-gradient(to bottom,#000 30%,transparent 100%);mask-image:linear-gradient(to bottom,#000 30%,transparent 100%)}.cvbg img{opacity:.42}.cv{min-height:0}.ph{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.cols,.cols.solo{grid-template-columns:minmax(0,1fr)}.specs{grid-template-columns:repeat(2,minmax(0,1fr))}.specs div:nth-child(3){padding-left:0;border-left:0}.specs div:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:600px){.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.stats div{padding-right:10px}.stats div+div{padding-left:10px}.sum{grid-template-columns:minmax(0,1fr);gap:2px}.sum dd{margin-bottom:10px}nav a{font-size:11px}nav .wrap{gap:2px 14px}.cards{grid-template-columns:minmax(0,1fr)}.lead{grid-template-columns:minmax(0,1fr)!important}.stats b{font-size:20px;white-space:normal}.steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.kv b{font-size:19px}.pair{grid-template-columns:minmax(0,1fr)}.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:2px 0;width:auto}.stack td::before{content:attr(data-l);display:block;font:500 10.5px/1.4 var(--mono);color:var(--mute);text-transform:uppercase}.specs b{font-size:24px}.hero{padding-top:96px}.credit{align-self:flex-start}}
+
+/* print: letter landscape, one project per page */
+
+/* astrophotography: one hero + 8 at a shared 16:9 cell, captions below (never on the image) */
+.astro{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 12px;margin-top:28px;align-items:start}
+.astro .hero{align-self:stretch}
+.astro figure{margin:0;display:flex;flex-direction:column;gap:7px}
+.astro .plate{aspect-ratio:16/9;padding:0;overflow:hidden;background:#000}
+.astro img{width:100%;height:100%;object-fit:cover;display:block}
+.astro .hero{grid-column:span 2;grid-row:span 2}
+.astro .hero .plate{aspect-ratio:auto;flex:1}
+.astro figcaption{display:flex;justify-content:space-between;gap:8px;margin:0;padding:0;font:400 11.5px/1.35 var(--mono);color:var(--mute);text-transform:none;letter-spacing:.02em}
+.astro figcaption b{color:var(--ink);font-weight:500}
+@media(max-width:860px){.astro{grid-template-columns:repeat(2,minmax(0,1fr))}.astro .hero{grid-row:auto}.astro .hero .plate{aspect-ratio:16/9;flex:none}}
+@media(max-width:600px){.astro figcaption{flex-direction:column;gap:1px}}
+
+@media print{
+ .astro{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px 8px;margin-top:10px}
+ .astro .hero{grid-column:span 2!important;grid-row:span 2!important}
+ .astro .hero .plate{aspect-ratio:auto!important;flex:1!important}
+ .astro figcaption{font-size:7.5px;gap:4px}
+ .astro figure{gap:3px}
+
+ @page{size:letter landscape;margin:0}
+ nav{display:none}
+ body{font-size:11px}
+ .wrap{max-width:none;padding-inline:38px}
+ .runhead{display:flex;position:fixed;top:0;left:0;right:0;z-index:20;justify-content:space-between;padding:9px 38px;background:var(--bg);border-bottom:1px solid var(--line);font:500 8.5px/1 var(--mono);color:var(--mute);letter-spacing:.1em}
+ .hero{padding-top:40px}
+ .cv{min-height:3.55in;padding-bottom:6px}
+ .cvt{max-width:4.6in}
+ .cvbg{width:76%;-webkit-mask-image:none!important;mask-image:none!important}
+ .cvbg .scr{display:none!important}
+ .cvbg .pr{display:block!important;object-fit:fill;opacity:1}
+ .credit{font-size:8.5px;margin-top:10px}
+ h1{font-size:72px}
+ .eyebrow{margin-bottom:12px;font-size:10px}
+ .lede{font-size:13px;margin-top:14px}
+ .contact{margin-top:14px}
+ .btn{min-height:30px;font-size:11px;padding:0 14px}
+ .avail{font-size:10.5px;margin-top:12px}
+ .cvi figcaption{font-size:9px;padding-top:4px}
+ .specs{margin-top:16px}
+ .specs div{padding-block:10px}
+ .specs b{font-size:26px}
+ .specs span{font-size:9px;margin-top:6px}
+ .index{margin-top:22px;padding-block:16px 0}
+ .cvi{width:min(100%,calc(3.5in * 1.6));justify-self:end}
+ .index .head{margin-bottom:10px}
+ .index h2{font-size:22px}
+ .index .head p{font-size:9.5px}
+ .cards{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:8px}
+ .card .tx{padding:8px 10px 10px;gap:5px}
+ .card h3{font-size:13.5px}
+ .card p{font-size:10px}
+ .tags span{font-size:8.5px;padding:3px 5px}
+ .proj{break-before:page;border:0;padding-block:36px 0}
+ .ph{margin-bottom:12px}
+ .stats{margin-top:10px}
+ .stats div{padding-right:26px}.stats div+div{padding-left:26px}
+ .sum{gap:4px 16px;margin-bottom:10px;padding-bottom:10px}
+ .sum dt{font-size:8.5px}
+ .sum dd{font-size:11.5px;line-height:1.45}
+ .key li{font-size:11px;line-height:1.45;padding:0 0 5px 14px}
+ .key li b{font-size:11px;line-height:1.45}
+ .used{font-size:9px;margin-top:8px}
+ .kick{font-size:9.5px;margin-bottom:8px}
+ .kick .n{padding:3px 6px}
+ h2{font-size:34px}
+ .out{font-size:12.5px;margin-top:8px}
+ .stats div{padding-top:8px}
+ .stats b{font-size:21px}
+ .stats span{font-size:8.5px;margin-top:5px}
+ .lead{gap:10px}
+ .lead{--h:2.6in;width:min(100%,calc(var(--h) * var(--r) + 10px));margin-inline:auto}
+ .lead.trio{width:min(100%,calc(var(--h) * var(--r) + 20px))}
+ #mount .lead{--h:2.75in}
+ #mount .brief{font-size:11px}
+ #uav .lead{--h:2.45in}
+ figcaption{font-size:9px;padding-top:4px}
+ .cols{margin-top:14px;gap:26px}
+ .rec.solo{margin-top:14px;gap:26px}
+ .brief{font-size:11.5px;margin-bottom:8px;line-height:1.5}
+ li{font-size:10.5px;line-height:1.38;padding:4px 0}
+ li b{font-size:10.5px;margin-bottom:1px}
+ .ev{gap:10px}
+ .box{padding:10px 12px}
+ h3{font-size:9px;margin-bottom:8px}
+ .steps b{font-size:10.5px}.steps span{font-size:9.5px}
+ .kv b{font-size:18px}.kv span{font-size:8.5px}
+ .bar p{font-size:10px;margin-bottom:4px}.bar b{font-size:18px}.bars{gap:8px}
+ .note{font-size:9px;margin-top:8px}
+ table{font-size:9.5px}th{font-size:8.5px;padding-bottom:5px}td{padding:3px 8px 3px 0;line-height:1.3}
+ .pair.sec{display:none}
+ .grid4{gap:6px;grid-template-columns:repeat(4,minmax(0,1fr))}
+ .tg p{font-size:9px;margin-bottom:2px}.tr{margin-bottom:2px;font-size:9px}.tr b{font-size:12px}.tchart{gap:4px}
+ .used{margin-top:10px;padding-top:8px;gap:5px}
+ .used span{font-size:8.5px;padding:3px 7px}
+ .used b{font-size:8.5px}
+ .teams>div{padding:14px}.teams li{font-size:10.5px;padding:3px 0}.teams h4{font-size:16px}.teams p{font-size:9px;margin-bottom:8px}
+ .tools{margin-top:20px;padding-top:16px;gap:16px}.tools p{font-size:10.5px}
+ .cta{margin-top:24px;padding-top:20px}.cta p{font-size:11px}
+ #mount .pair{display:none}
+ .cols,.cols.solo{grid-template-columns:minmax(0,7fr) minmax(0,5fr)!important}
+ .rec.solo{grid-template-columns:minmax(0,5fr) minmax(0,7fr)!important}
+ .specs{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+ .specs div:nth-child(3){padding-left:20px!important;border-left:1px solid var(--line)!important}
+ .specs div:nth-child(n+3){border-top:0!important}
+
+ .cvi{order:0!important}
+ .ev{position:static!important}
+ .box,figure,tr,li,.card{break-inside:avoid}
+}
+
+</style>
+</head>
+<body>
+<div class="runhead"><span>DANIEL YOO · ENGINEERING PORTFOLIO</span><span>iamhappydaniel@gmail.com · linkedin.com/in/daniel-yoo-princeton</span></div>
+<nav><div class="wrap"><b>Daniel Yoo</b><a href="#work">Work</a><a href="#dbs">DBS-114</a><a href="#mount">Mount</a><a href="#dbs150">DBS-150</a><a href="#corvus">CORVUS-114</a><a href="#uav">Kestrel</a><a href="#astro">Astro</a><a href="#teams">Teams</a><a href="#contact">Contact</a></div></nav>
+
+<header class="cover">
+<div class="hero">
+ <div class="cvbg" aria-hidden="true"><img class="scr" src="img/a_veilw.jpg" alt="" width="2200" height="1192"><img class="pr" src="img/cover_bg_print.jpg" alt="" width="2000" height="1000"></div>
+ <div class="wrap">
+ <div class="cv">
+  <div class="cvt">
+   <p class="eyebrow">Engineering portfolio · 2026</p>
+   <h1>Daniel Yoo</h1>
+   <p class="lede"><b>Mechanical &amp; aerospace engineering, Princeton University.</b> I design, simulate, build and test telescopes, mounts and aircraft, then iterate until the data says they work.</p>
+   <div class="contact">
+    <a class="btn main" href="mailto:iamhappydaniel@gmail.com">iamhappydaniel@gmail.com</a>
+    <a class="btn" href="https://www.linkedin.com/in/daniel-yoo-princeton">LinkedIn</a>
+    <a class="btn" href="Daniel_Yoo_Portfolio.pdf" download>Download PDF</a>
+   </div>
+   <p class="avail"><i></i>Seeking Summer 2027 mechanical, aerospace and hardware internships</p>
+  </div>
+  <p class="credit">Background: Western Veil Nebula, imaged with my DBS-114 V2 · 7 h</p>
+ </div>
+ </div>
+</div>
+<div class="wrap">
+ <div class="index" id="work">
+  <div class="head"><h2>Selected work</h2><p>Five hardware projects · design, simulation, build and test</p></div>
+  <div class="cards">
+  <a class="card" href="#dbs"><div class="th"><img src="img/p_dbs114_field.jpg" alt="" width="1600" height="870"></div><div class="tx"><span class="cn">01</span><h3>DBS-114 astrograph</h3><p>Printed f/3.95 imaging telescope; founded and led the team.</p></div></a>
+  <a class="card" href="#mount"><div class="th"><img src="img/p_wedge.jpg" alt="" width="1292" height="713"></div><div class="tx"><span class="cn">02</span><h3>Strain-wave EQ mount</h3><p>Guiding error cut from 1.8″ to 0.8″ RMS.</p></div></a>
+  <a class="card" href="#dbs150"><div class="th"><img src="img/p_dbs150_day.jpg" alt="" width="1292" height="705"></div><div class="tx"><span class="cn">03</span><h3>DBS-150 astrograph</h3><p>6-inch f/4 that beat a commercial 8-inch.</p></div></a>
+  <a class="card" href="#corvus"><div class="th"><img src="img/r_corvus.jpg" alt="" width="2000" height="1125"></div><div class="tx"><span class="cn">04</span><h3>CORVUS-114</h3><p>Fully printable 900 mm telescope, sized by FEA.</p></div></a>
+  <a class="card" href="#uav"><div class="th"><img src="img/uav_full.jpg" alt="" width="1387" height="768"></div><div class="tx"><span class="cn">05</span><h3>Kestrel UAV</h3><p>Autonomous 180 cm V-tail that flew autonomous Return-to-Home.</p></div></a>
+  </div>
+ </div>
+</div></header>
+
+<section class="proj" id="dbs"><div class="wrap">
+ <header class="ph">
+  <span class="kick"><span class="n">01</span><em>Founder &amp; project lead</em>DBS team · Nov 2025 – May 2026</span>
+  <h2>DBS-114 imaging astrograph</h2>
+  <p class="out">A mostly 3D-printed f/3.95 imaging telescope that proved low-cost astrophotography optics work</p>
+  <div class="stats"><div><b>$3,000</b><span>Keller Center grant</span></div><div><b>f/3.95</b><span>114 mm primary</span></div><div><b class=s>0.094 mm</b><span>peak spider deflection, FEA</span></div></div>
+ </header>
+ <div class="lead trio" style="grid-template-columns:1.839fr 1.485fr 1.813fr;--r:5.136"><figure><div class="plate"><img src="img/p_dbs114_field.jpg" alt="DBS-114 with its camera on the strain-wave mount outdoors" width="1600" height="870" loading="eager"></div><figcaption>DBS-114 in the field with camera, guider and focuser motor.</figcaption></figure><figure><div class="plate"><img src="img/x_dbs114.jpg" alt="Exploded CAD view of DBS-114" width="1783" height="1201" loading="eager"></div><figcaption>Exploded CAD: spider, secondary, linear-rail focuser, mirror cell, collimation springs and cooling fan.</figcaption></figure><figure><div class="plate"><img src="img/a_tadpole.jpg" alt="IC 410 Tadpole Nebula imaged with DBS-114" width="1200" height="662" loading="eager"></div><figcaption>Result: IC 410 Tadpole Nebula, SHO, 19 h.</figcaption></figure></div>
+ <div class="cols"><div class="rec"><dl class="sum"><dt>Goal</dt><dd>Prove a good imaging telescope can be 3D-printed at low cost.</dd><dt>My role</dt><dd>Founded and led the 3-person DBS team; led the CAD, FEA and OnStep firmware.</dd><dt>Result</dt><dd>Imaged the Veil Nebula for 5–6 hours under both dark and city skies.</dd></dl><ul class="key"><li><b>Stiffness.</b> Reduced flex under camera weight by moving the focuser to the bottom of the tube.</li><li><b>Spider.</b> Replaced a 3-vane carbon spider that bloated bright stars with a printed 4-vane design; SolidWorks FEA showed 0.094 mm peak deflection, safety factor above 120.</li><li><b>Thermal.</b> Kept the mirror dew-free by designing a fan nozzle from ANSYS CFD airflow results.</li></ul><p class="used"><b>Tools</b>SolidWorks CAD &amp; FEA · ANSYS CFD · OnStep · 3D printing · PixInsight</p></div><div class="ev"><div class="box">
+  <h3>Focuser: four designs to get stiff and smooth</h3>
+  <div class="steps">
+   <div><b>Rack &amp; pinion</b><span>Stuck and twisted under side load</span></div>
+   <div><b>Helical thread</b><span>Enough clearance to stop binding left too much slack</span></div>
+   <div><b>Ball helicoid</b><span>Low play, but hand-sanded to fit</span></div>
+   <div class="win"><b>Linear rail</b><span>Two rails, lead screw and motor: chosen</span></div>
+  </div>
+ </div></div></div>
+</div></section>
+<section class="proj" id="mount"><div class="wrap">
+ <header class="ph">
+  <span class="kick"><span class="n">02</span><em>Project lead</em>DBS team · carries DBS-114 and DBS-150</span>
+  <h2>Strain-wave equatorial mount</h2>
+  <p class="out">Cut guiding error from 1.8″ to 0.8″ RMS through mechanical redesign</p>
+  <div class="stats"><div><b class=s>1.8″ → 0.8″</b><span>guiding error, RMS</span></div><div><b>8,888.89</b><span>OnStep steps per degree</span></div><div><b>~30″</b><span>polar alignment</span></div></div>
+ </header>
+ <div class="lead" style="grid-template-columns:1.812fr 0.715fr;--r:2.527"><figure><div class="plate"><img src="img/p_wedge.jpg" alt="Close-up of the red-anodized CNC wedge and carbon fiber tubes on the mount" width="1292" height="713" loading="eager"></div><figcaption>The machined wedge, carbon axis tubes and printed drive housings.</figcaption></figure><figure><div class="plate"><img src="img/x_mount.jpg" alt="Exploded CAD view of the strain-wave mount" width="1206" height="1686" loading="eager"></div><figcaption>Exploded CAD: strain-wave drives, stepper gearboxes and clamp flanges.</figcaption></figure></div>
+ <div class="cols"><div class="rec"><dl class="sum"><dt>Goal</dt><dd>Make the team's strain-wave mount accurate enough for DBS-114's fine pixel scale.</dd><dt>My role</dt><dd>Led the redesign: SolidWorks CAD, drivetrain and OnStep setup; a teammate led the CNC wedge.</dd><dt>Result</dt><dd>Cut total guiding error from about 1.8″ to 0.8″ RMS, measured in PHD2.</dd></dl><ul class="key"><li><b>Lever arm.</b> Reduced RA error by redesigning parts to bring the dec and RA axes closer together.</li><li><b>Drivetrain.</b> Reduced backlash with precision gearboxes and rebuilt strain-wave units; recalculated OnStep to 8,888.89 steps per degree.</li><li><b>Wedge.</b> Stopped the wedge interface from bending by replacing a printed dovetail with a carbon fiber sandwich.</li><li><b>Manufacturing.</b> Prepared tolerance drawings with the team for CNC machining; loosened a bearing bore to +0.1/−0 mm in review.</li></ul><p class="used"><b>Tools</b>SolidWorks · OnStep · Strain-wave gearing · Tolerance drawings · NINA · PHD2</p></div><div class="ev"><div class="box">
+  <h3>Guiding error, total RMS (arcseconds)</h3>
+  <div class="bars" id="gbars"></div>
+  <p class="note">Measured in PHD2.</p>
+ </div></div></div>
+</div></section>
+<section class="proj" id="dbs150"><div class="wrap">
+ <header class="ph">
+  <span class="kick"><span class="n">03</span><em>Project lead</em>DBS team · 2026</span>
+  <h2>DBS-150 imaging astrograph</h2>
+  <p class="out">Designed a 6-inch f/4 around a stock telescope's flaws; it outperformed a commercial 8-inch</p>
+  <div class="stats"><div><b>150 mm f/4</b><span>printed Newtonian</span></div><div><b>90 mm</b><span>CAD error found and fixed</span></div><div><b class=s>6″ &gt; 8″</b><span>beat a commercial 8-inch</span></div></div>
+ </header>
+ <div class="lead trio" style="grid-template-columns:1.833fr 1.488fr 1.799fr;--r:5.119"><figure><div class="plate"><img src="img/p_dbs150_day.jpg" alt="DBS-150 on the strain-wave mount outdoors in daylight" width="1292" height="705" loading="eager"></div><figcaption>DBS-150 on the strain-wave mount, imaging train attached.</figcaption></figure><figure><div class="plate"><img src="img/x_dbs150.jpg" alt="Exploded CAD view of DBS-150" width="1800" height="1210" loading="eager"></div><figcaption>Exploded CAD: steel-vane spider, carbon truss rods and whiffletree mirror cell.</figcaption></figure><figure><div class="plate"><img src="img/a_sh2124.jpg" alt="Sh2-124 nebula imaged with DBS-150" width="1200" height="667" loading="eager"></div><figcaption>Result: Sh2-124, SHO, 72 h.</figcaption></figure></div>
+ <div class="cols"><div class="rec"><dl class="sum"><dt>Goal</dt><dd>A 6-inch f/4 imaging scope that fixes every flaw we found in a stock telescope.</dd><dt>My role</dt><dd>Led the project, designed the spider with FEA and diagnosed the optics.</dd><dt>Result</dt><dd>Outperformed a commercial 8-inch f/4 on M16 and M51: sharper stars, cleaner dust lanes.</dd></dl><ul class="key"><li><b>Spider.</b> Selected a 4-vane steel spider, 30 mm deep, after FEA of candidate designs at 10 lb and 45°.</li><li><b>Truss.</b> Prevented thermal focus drift by carrying the optics on four 15 mm carbon fiber tubes instead of a steel tube.</li><li><b>CAD error.</b> Found and fixed a 90 mm light-path error in the master CAD after first light failed to reach focus.</li><li><b>Collimation.</b> Diagnosed shift under gravity with an autocollimator; fixed the whiffletree, retaining ring and pinch points.</li></ul><p class="used"><b>Tools</b>CAD · FEA · Autocollimation · Carbon fiber · Stray-light control</p></div><div class="ev"><figure class="fea"><div class="fgrid"><div class="plate"><img src="img/fea_spider_a.jpg" alt="Spider FEA result, candidate A" width="745" height="722"></div><div class="plate"><img src="img/fea_spider_b.jpg" alt="Spider FEA result, candidate B" width="817" height="727"></div><div class="plate"><img src="img/fea_spider_c.jpg" alt="Spider FEA result, candidate C" width="725" height="727"></div><div class="plate"><img src="img/fea_spider_d.jpg" alt="Spider FEA result, candidate D" width="652" height="725"></div></div><figcaption>Spider FEA: four candidate designs under 10 lb at 45°, compared before choosing the final steel-vane spider.</figcaption></figure></div></div>
+</div></section>
+<section class="proj" id="corvus"><div class="wrap">
+ <header class="ph">
+  <span class="kick"><span class="n">04</span><em>Personal project</em>Nov 2026 – present</span>
+  <h2>CORVUS-114 printed truss Newtonian</h2>
+  <p class="out">A fully printable 900 mm telescope, sized by static and modal FEA</p>
+  <div class="stats"><div><b class=s>13.8 Hz</b><span>first vibration mode</span></div><div><b>f/7.9</b><span>114 mm, 900 mm focal length</span></div><div><b>PETG-CF</b><span>support-free structure</span></div></div>
+ </header>
+ <div class="lead" style="grid-template-columns:1.778fr 1.688fr;--r:3.466"><figure><div class="plate"><img src="img/r_corvus.jpg" alt="Render of CORVUS-114 on its plywood rocker mount" width="2000" height="1125" loading="eager"></div><figcaption>CAD assembly in Autodesk Fusion, rendered.</figcaption></figure><figure><div class="plate"><img src="img/corvus_modal_fea.jpg" alt="Fusion modal analysis of the CORVUS-114 system" width="1418" height="840" loading="eager"></div><figcaption>Modal study: first mode about 13.8 Hz at the upper cage.</figcaption></figure></div>
+ <div class="cols solo"><div class="rec"><dl class="sum"><dt>Goal</dt><dd>A 900 mm visual telescope that prints on a home printer and holds collimation.</dd><dt>My role</dt><dd>Solo: full design, simulation and test plan.</dd><dt>Status</dt><dd>Design checked in static and modal FEA; fit-test coupons printed.</dd></dl><ul class="key"><li><b>Printability.</b> Designed every structural part in PETG-CF to print without supports.</li><li><b>Mass.</b> Set part masses from static and modal FEA (Fusion, CalculiX) on the spider, mirror cell and focuser.</li><li><b>Fit.</b> Tuned thread, bore and tube-socket clearances with printed test coupons before the full print.</li></ul><p class="used"><b>Tools</b>Autodesk Fusion · Fusion Simulation · CalculiX · PETG-CF printing</p></div></div>
+</div></section>
+<section class="proj" id="uav"><div class="wrap">
+ <header class="ph">
+  <span class="kick"><span class="n">05</span><em>Personal project</em>Jun 2026 – present</span>
+  <h2>Kestrel autonomous fixed-wing UAV</h2>
+  <p class="out">Flew and returned home autonomously; the crash that followed was traced to a field repair</p>
+  <div class="stats"><div><b>180 cm</b><span>V-tail wingspan</span></div><div><b>S1221</b><span>high-lift airfoil</span></div><div><b class=s>RTH</b><span>autonomous Return-to-Home</span></div></div>
+ </header>
+ <div class="lead trio" style="grid-template-columns:1.806fr 2.053fr 1.358fr;--r:5.218"><figure><div class="plate"><img src="img/uav_full.jpg" alt="Kestrel fully assembled on a wooden deck" width="1387" height="768" loading="eager"></div><figcaption>Kestrel fully assembled: 180 cm wing, carbon boom and V-tail.</figcaption></figure><figure><div class="plate"><img src="img/x_kestrel.jpg" alt="Exploded CAD view of Kestrel" width="2000" height="974" loading="eager"></div><figcaption>Exploded CAD: wing, two-piece fuselage, GPS mast, motor and V-tail on a carbon boom.</figcaption></figure><figure><div class="plate"><img src="img/uav_layup_c.jpg" alt="Fiberglass layup over the foam wing core" width="1190" height="876" loading="eager"></div><figcaption>Build: fiberglass skin laid up over the hot-wire foam wing core.</figcaption></figure></div>
+ <div class="cols"><div class="rec"><dl class="sum"><dt>Goal</dt><dd>A 180 cm V-tail that flies GPS missions and eventually lands itself.</dd><dt>My role</dt><dd>Solo: airframe, composite wing, powertrain testing and INAV setup.</dd><dt>Result</dt><dd>Flew a full autonomous Return-to-Home; root-caused the later crash.</dd></dl><ul class="key"><li><b>Wing.</b> Built a high-lift S1221 wing to carry the autonomy hardware: hot-wire foam cores, carbon spar, fiberglass skin.</li><li><b>Balance.</b> Moved the CG forward by replacing a 250 g printed tail with a Depron V-tail.</li><li><b>Roll drift.</b> Fixed a roll drift by tracing it to a heavy wing panel and GPS placement, then rebalancing.</li><li><b>Failure.</b> Root-caused the crash to a failed glue repair on the tail mount. Lesson: never field-fix a primary structural joint.</li></ul><p class="used"><b>Tools</b>Hot-wire cutting · Fiberglass layup · 3D printing · Thrust testing · INAV</p></div><div class="ev"><div class="box">
+  <h3>Thrust stand: static thrust at ~50% throttle (g)</h3>
+  <div class="tchart" id="tchart"></div>
+  <p class="note">Approximate, read from my test-stand charts.</p>
+ </div></div></div>
+</div></section>
+
+<section class="proj" id="astro"><div class="wrap">
+ <header class="ph"><span class="kick"><span class="n">06</span><em>Results</em>Imaged with DBS-114 and DBS-150</span><h2>Astrophotography</h2>
+  <p class="out">What the telescopes and mount produce: deep-sky images with up to 72 hours of integration per target</p></header>
+ <div class="astro"><figure class="hero"><div class="plate"><img src="img/a_veilw.jpg" alt="Western Veil Nebula imaged with DBS-114 V2" width="2200" height="1192" loading="lazy"></div><figcaption><b>Western Veil Nebula</b>DBS-114 V2 · 7 h</figcaption></figure><figure><div class="plate"><img src="img/a_sh2124.jpg" alt="Sh2-124 emission nebula" width="1200" height="667" loading="lazy"></div><figcaption><b>Sh2-124</b>DBS-150 · SHO · 72 h</figcaption></figure><figure><div class="plate"><img src="img/a_wolf.jpg" alt="vdB 152 Wolf Cave Nebula" width="1200" height="630" loading="lazy"></div><figcaption><b>vdB 152</b>DBS-150 · HaLRGB · 56 h</figcaption></figure><figure><div class="plate"><img src="img/a_leo.jpg" alt="Leo Triplet galaxies" width="1200" height="666" loading="lazy"></div><figcaption><b>Leo Triplet</b>DBS-150 · HaLRGB · 54 h</figcaption></figure><figure><div class="plate"><img src="img/a_simeis.jpg" alt="Simeis 147 supernova remnant" width="1200" height="654" loading="lazy"></div><figcaption><b>Simeis 147</b>DBS-150 · HOO · 35 h</figcaption></figure><figure><div class="plate"><img src="img/a_red114.jpg" alt="Gecko Nebula" width="1200" height="691" loading="lazy"></div><figcaption><b>Gecko Nebula</b>DBS-114 · 33 h</figcaption></figure><figure><div class="plate"><img src="img/a_sh291.jpg" alt="Sh2-91 supernova remnant filaments" width="1200" height="664" loading="lazy"></div><figcaption><b>Sh2-91</b>DBS-150 · HOO · 32 h</figcaption></figure><figure><div class="plate"><img src="img/a_angel.jpg" alt="NGC 2170 reflection nebula" width="1200" height="677" loading="lazy"></div><figcaption><b>NGC 2170</b>DBS-150 · LRGB · 24 h</figcaption></figure><figure><div class="plate"><img src="img/a_sh2188.jpg" alt="Sh2-188 planetary nebula" width="1200" height="659" loading="lazy"></div><figcaption><b>Sh2-188</b>DBS-150 · HSO · 24 h</figcaption></figure><figure><div class="plate"><img src="img/a_tadpole.jpg" alt="IC 410 Tadpole Nebula" width="1200" height="662" loading="lazy"></div><figcaption><b>IC 410 Tadpole</b>DBS-114 · SHO · 19 h</figcaption></figure><figure><div class="plate"><img src="img/a_ring.jpg" alt="M57 Ring Nebula" width="1088" height="612" loading="lazy"></div><figcaption><b>M57 Ring Nebula</b>DBS-150 · 17 h</figcaption></figure><figure><div class="plate"><img src="img/a_rosette.jpg" alt="Rosette Nebula" width="1200" height="666" loading="lazy"></div><figcaption><b>Rosette Nebula</b>DBS-150 · SHO · 15 h</figcaption></figure><figure><div class="plate"><img src="img/a_flaming.jpg" alt="Flaming Star Nebula" width="1200" height="678" loading="lazy"></div><figcaption><b>Flaming Star</b>DBS-114 · HSS · 5 h</figcaption></figure></div>
+</div></section>
+<section class="proj" id="teams"><div class="wrap">
+ <header class="ph"><div class="pt"><span class="kick"><span class="n">07</span>Princeton student teams</span><h2>Engineering teams</h2></div></header>
+ <div class="teams">
+  <div><h4>IREC rocketry</h4><p>Aerodynamics &amp; airbrake sub-team</p><ul><li>ANSYS CFD on deployable airbrake geometries for apogee control.</li><li>Validated trajectories from post-flight avionics telemetry.</li></ul></div>
+  <div><h4>Aero Princeton</h4><p>AIAA Design/Build/Fly · lead pilot, aero testing</p><ul><li>Low-Reynolds-number wind tunnel tests to calibrate flight-sim models.</li><li>Lead test pilot, feeding handling data back into the airframe.</li></ul></div>
+  <div><h4>Princeton Racing Electric</h4><p>Composites &amp; aerodynamics sub-team</p><ul><li>Fabricated and inspected carbon fiber composite parts.</li><li>Modeled aerodynamic components in Fusion 360.</li></ul></div>
+ </div>
+ <div class="tools">
+  <div><h3>CAD &amp; simulation</h3><p>SolidWorks (CAD &amp; FEA), Autodesk Fusion (CAD &amp; Simulation), Onshape, CalculiX, ANSYS CFD, RealFlight Evolution</p></div>
+  <div><h3>Code &amp; firmware</h3><p>C/C++ (Arduino, OnStep), Python, MATLAB, Java; INAV configuration</p></div>
+  <div><h3>Build &amp; test</h3><p>3D printing (PETG-CF, ABS-CF, PC, PLA), composite layup, hot-wire cutting, CNC drawings, thrust and wind tunnel testing, autocollimation</p></div>
+  <div><h3>Imaging</h3><p>PixInsight, NINA, PHD2, Siril</p></div>
+ </div>
+ <div class="cta" id="contact">
+  <div><h2>Let's talk</h2><p>Open to Summer 2027 and off-cycle mechanical, aerospace and hardware internships.</p></div>
+  <div class="contact"><a class="btn main" href="mailto:iamhappydaniel@gmail.com">iamhappydaniel@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/daniel-yoo-princeton">linkedin.com/in/daniel-yoo-princeton</a><a class="btn" href="Daniel_Yoo_Portfolio.pdf" download>Download PDF</a></div>
+ </div>
+</div></section>
+
+<script>
+{
+ const g=[["DBS-114 first light on the original mount",1.8],["Shorter dec-to-RA lever arm + precision gearboxes",1.0],["Carbon fiber sandwich wedge adapter",0.8]];
+ const el=document.getElementById('gbars');
+ el.innerHTML=g.map(([t,v],i)=>`<div class="bar${i===g.length-1?' last':''}"><div><p>${t}</p><i style="width:${(v/1.8*100).toFixed(1)}%"></i></div><b>${v.toFixed(1)}″</b></div>`).join('');
+ const t=[["7×3.5×3 prop",690,1010],["9×4.7×2 prop",930,995],["8×6×2 prop",600,null]];
+ document.getElementById('tchart').innerHTML=t.map(([n,a,b])=>`<div class="tg"><p>${n}</p><div class="tr"><span>3S</span><i style="width:${(a/1100*100).toFixed(1)}%"></i><b>~${a}</b></div>${b?`<div class="tr s4"><span>4S</span><i style="width:${(b/1100*100).toFixed(1)}%"></i><b>~${b}</b></div>`:''}</div>`).join('');
+}
+</script>
+</body>
+</html>
