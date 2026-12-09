@@ -68,7 +68,6 @@
   <div class="stats"><div><b>$3,000</b><span>Keller Center grant</span></div><div><b>f/3.95</b><span>114 mm primary</span></div><div><b class=s>0.094 mm</b><span>peak spider deflection, FEA</span></div></div>
  </header>
  <div class="lead trio" style="grid-template-columns:1.839fr 1.485fr 1.813fr;--r:5.136"><figure><div class="plate"><picture><source type="image/webp" srcset="img/p_dbs114_field-640.webp 640w, img/p_dbs114_field.webp 1600w" sizes="(max-width:600px) 100vw, 34vw"><img src="img/p_dbs114_field.jpg" alt="DBS-114, a black 3D-printed Newtonian telescope with camera, guide scope and focuser motor, on the strain-wave mount in a backyard at dusk" width="1600" height="870" loading="lazy" decoding="async"></picture></div><figcaption>DBS-114 in the field with camera, guider and focuser motor.</figcaption></figure><figure><div class="plate"><picture><source type="image/webp" srcset="img/x_dbs114-640.webp 640w, img/x_dbs114.webp 1783w" sizes="(max-width:600px) 100vw, 34vw"><img src="img/x_dbs114.jpg" alt="Exploded CAD render of DBS-114 along the optical axis: dew shield, spider and secondary mirror, printed tube, linear-rail focuser, primary mirror, mirror cell with collimation springs, and cooling fan" width="1783" height="1201" loading="lazy" decoding="async"></picture></div><figcaption>Exploded CAD: spider, secondary, linear-rail focuser, mirror cell, collimation springs and cooling fan.</figcaption></figure><figure><div class="plate"><picture><source type="image/webp" srcset="img/a_tadpole-640.webp 640w, img/a_tadpole.webp 1200w" sizes="(max-width:600px) 100vw, 34vw"><img src="img/a_tadpole.jpg" alt="IC 410 Tadpole Nebula imaged with DBS-114: a blue core ringed by orange gas, with the two tadpole-shaped dust streamers" width="1200" height="662" loading="lazy" decoding="async"></picture></div><figcaption>Result: IC 410 Tadpole Nebula, SHO, <span data-astro-time="tadpole">19 h</span>.</figcaption></figure></div>
- <!-- TODO(Daniel): confirm the Veil integration time. This line used to say "5–6 hours"; it now reads the same value as the gallery (ASTRO 'veilw' in js/main.js). -->
  <div class="cols"><div class="rec"><dl class="sum"><dt>Goal</dt><dd>Prove a good imaging telescope can be 3D-printed at low cost.</dd><dt>My role</dt><dd>Founded and led the 3-person DBS team; led the CAD, FEA and OnStep firmware.</dd><dt>Result</dt><dd>Imaged the Veil Nebula for <span data-astro-time="veilw">7 h</span> under both dark and city skies.</dd></dl><ul class="key"><li><b>Stiffness.</b> Reduced flex under camera weight by moving the focuser to the bottom of the tube.</li><li><b>Spider.</b> Replaced a 3-vane carbon spider that bloated bright stars with a printed 4-vane design; SolidWorks FEA showed 0.094 mm peak deflection, safety factor above 120.</li><li><b>Thermal.</b> Kept the mirror dew-free by designing a fan nozzle from ANSYS CFD airflow results.</li></ul><p class="used"><b>Tools</b>SolidWorks CAD &amp; FEA · ANSYS CFD · OnStep · 3D printing · PixInsight</p></div><div class="ev"><div class="box">
   <h3>Focuser: four designs to get stiff and smooth</h3>
   <div class="steps">
@@ -158,11 +157,11 @@
   <article class="box fail">
    <span class="cn">Kestrel · Project 05</span>
    <h4>A glue repair on the tail mount</h4>
-   <!-- TODO(Daniel): add how you traced the crash to the repair (wreckage, flight log, video), and what changes in the new fuselage. -->
+   <!-- TODO(Daniel): add how you traced the crash to the repair (wreckage, flight log, video). -->
    <dl class="sum">
     <dt>Problem</dt><dd>After a full autonomous Return-to-Home, Kestrel crashed on a later flight.</dd>
-    <dt>How I found it</dt><dd>Root-caused the crash to a failed glue repair on the tail mount.</dd>
-    <dt>Fix</dt><dd>In progress: the fuselage is being rebuilt stronger.</dd>
+    <dt>How I found it</dt><dd>Root-caused the crash to a temporary glue repair on the tail mount that failed.</dd>
+    <dt>Fix</dt><dd>In progress: rebuilding a stronger fuselage that seats the carbon tail boom further into the body.</dd>
     <dt class="l">Lesson</dt><dd class="l">Never field-fix a primary structural joint.</dd>
    </dl>
   </article>
