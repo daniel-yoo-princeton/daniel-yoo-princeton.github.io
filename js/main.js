@@ -6,11 +6,9 @@
 
 /* Astrophotography. One source for the gallery, the lightbox and every
    place an integration time is quoted on the page (data-astro-time="id").
-   filters: null = not stated yet, the row is left out of the lightbox. */
+   filters: null leaves that row out of the lightbox. */
 const ASTRO = [
-  // TODO(Daniel): confirm the true Western Veil integration time. The site used to say both "5–6 hours" and "7 h".
-  // TODO(Daniel): filters for Western Veil.
-  { id: 'veilw', file: 'a_veilw', w: 2200, h: 1192, target: 'Western Veil Nebula', scope: 'DBS-114 V2', filters: null, time: '7 h',
+  { id: 'veilw', file: 'a_veilw', w: 2200, h: 1192, target: 'Western Veil Nebula', scope: 'DBS-114 V2', filters: 'Dual-band (SV220), color camera', time: '7 h',
     alt: 'Western Veil Nebula: red and teal filaments of a supernova remnant arcing across a dense star field, imaged with DBS-114 V2' },
   { id: 'sh2124', file: 'a_sh2124', w: 1200, h: 667, target: 'Sh2-124', scope: 'DBS-150', filters: 'SHO', time: '72 h',
     alt: 'Sh2-124 emission nebula: a gold and green core crossed by dark dust lanes inside blue gas, imaged with DBS-150' },
@@ -20,8 +18,7 @@ const ASTRO = [
     alt: 'Leo Triplet: three spiral galaxies, one edge-on with a dark dust lane, and a faint tidal tail, imaged with DBS-150' },
   { id: 'simeis', file: 'a_simeis', w: 1200, h: 654, target: 'Simeis 147', scope: 'DBS-150', filters: 'HOO', time: '35 h',
     alt: 'Simeis 147 supernova remnant: a web of thin red and blue filaments across the frame, imaged with DBS-150' },
-  // TODO(Daniel): filters for Gecko Nebula.
-  { id: 'gecko', file: 'a_red114', w: 1200, h: 691, target: 'Gecko Nebula', scope: 'DBS-114', filters: null, time: '33 h',
+  { id: 'gecko', file: 'a_red114', w: 1200, h: 691, target: 'Gecko Nebula', scope: 'DBS-114', filters: 'HaRGB', time: '33 h',
     alt: 'Gecko Nebula: a small bright-rimmed dark cloud at the edge of a broad red hydrogen glow, imaged with DBS-114' },
   { id: 'sh291', file: 'a_sh291', w: 1200, h: 664, target: 'Sh2-91', scope: 'DBS-150', filters: 'HOO', time: '32 h',
     alt: 'Sh2-91 supernova remnant: long, thin red and teal shock filaments running across a star field, imaged with DBS-150' },
@@ -31,8 +28,7 @@ const ASTRO = [
     alt: 'Sh2-188 planetary nebula: a red and orange shell, brighter along one curved edge, imaged with DBS-150' },
   { id: 'tadpole', file: 'a_tadpole', w: 1200, h: 662, target: 'IC 410 Tadpole', scope: 'DBS-114', filters: 'SHO', time: '19 h',
     alt: 'IC 410 Tadpole Nebula: a blue core ringed by orange gas, with the two tadpole-shaped dust streamers, imaged with DBS-114' },
-  // TODO(Daniel): filters for M57.
-  { id: 'ring', file: 'a_ring', w: 1088, h: 612, target: 'M57 Ring Nebula', scope: 'DBS-150', filters: null, time: '17 h',
+  { id: 'ring', file: 'a_ring', w: 1088, h: 612, target: 'M57 Ring Nebula', scope: 'DBS-150', filters: 'HOO + RGB stars', time: '17 h',
     alt: 'M57 Ring Nebula: a bright teal and red ring surrounded by its faint outer halo, imaged with DBS-150' },
   { id: 'rosette', file: 'a_rosette', w: 1200, h: 666, target: 'Rosette Nebula', scope: 'DBS-150', filters: 'SHO', time: '15 h',
     alt: 'Rosette Nebula: the central star cluster in a blue cavity ringed by orange gas and dark globules, imaged with DBS-150' },
@@ -73,7 +69,7 @@ const SLIDERS = [
 /* CORVUS-114 3D model. Export the GLB to src, then set enabled: true.
    The static render stays if the file is missing or fails to load. */
 const MODEL = {
-  enabled: false, // TODO(Daniel): set true once assets/models/corvus-114.glb is in the repo
+  enabled: true,
   src: 'assets/models/corvus-114.glb',
   lib: 'https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js',
   alt: 'Interactive 3D model of the CORVUS-114 exploded assembly',
@@ -291,7 +287,7 @@ function viewer() {
     const mv = document.createElement('model-viewer');
     const attrs = {
       src: MODEL.src, alt: MODEL.alt, 'camera-controls': '', 'touch-action': 'pan-y', 'disable-zoom': '',
-      'interaction-prompt': 'none', 'shadow-intensity': '0.6', loading: 'eager', reveal: 'auto',
+      'interaction-prompt': 'none', 'camera-orbit': '55deg 72deg auto', 'shadow-intensity': '0.6', loading: 'eager', reveal: 'auto',
     };
     if (!reduceMotion) { attrs['auto-rotate'] = ''; attrs['auto-rotate-delay'] = '1500'; }
     Object.entries(attrs).forEach(([k, v]) => mv.setAttribute(k, v));
