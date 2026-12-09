@@ -84,8 +84,7 @@
   <span class="kick"><span class="n">02</span><span class="status built">Built &amp; tested</span><em>Project lead</em>DBS team · carries DBS-114 and DBS-150</span>
   <h2>Strain-wave equatorial mount</h2>
   <p class="out">Cut guiding error from 1.8″ to 0.8″ RMS through mechanical redesign</p>
-  <!-- TODO(Daniel): give the "~30″ polar alignment" figure one line of context: is it the residual alignment error, and how was it measured (which tool)? Then change the label below. -->
-  <div class="stats"><div><b class=s>1.8″ → 0.8″</b><span>guiding error, RMS</span></div><div><b>8,888.89</b><span>OnStep steps per degree</span></div><div><b>~30″</b><span>polar alignment</span></div></div>
+  <div class="stats"><div><b class=s>1.8″ → 0.8″</b><span>guiding error, RMS</span></div><div><b>8,888.89</b><span>OnStep steps per degree</span></div></div>
  </header>
  <div class="lead" style="grid-template-columns:1.812fr 0.715fr;--r:2.527"><figure><div class="plate"><picture><source type="image/webp" srcset="img/p_wedge-640.webp 640w, img/p_wedge.webp 1292w" sizes="(max-width:600px) 100vw, 70vw"><img src="img/p_wedge.jpg" alt="Close-up of the mount: a red-anodized CNC-machined wedge with an altitude adjustment knob, carbon fiber axis tubes and black printed drive housings" width="1292" height="713" loading="lazy" decoding="async"></picture></div><figcaption>The machined wedge, carbon axis tubes and printed drive housings.</figcaption></figure><figure><div class="plate"><picture><source type="image/webp" srcset="img/x_mount-640.webp 640w, img/x_mount.webp 1206w" sizes="(max-width:600px) 100vw, 28vw"><img src="img/x_mount.jpg" alt="Exploded CAD render of the strain-wave mount: both axes separated into stepper motor, gearbox, red clamp flanges, strain-wave drive, bearings and base" width="1206" height="1686" loading="lazy" decoding="async"></picture></div><figcaption>Exploded CAD: strain-wave drives, stepper gearboxes and clamp flanges.</figcaption></figure></div>
  <div class="cols"><div class="rec"><dl class="sum"><dt>Goal</dt><dd>Make the team's strain-wave mount accurate enough for DBS-114's fine pixel scale.</dd><dt>My role</dt><dd>Led the redesign: SolidWorks CAD, drivetrain and OnStep setup; a teammate led the CNC wedge.</dd><dt>Result</dt><dd>Cut total guiding error from about 1.8″ to 0.8″ RMS, measured in PHD2.</dd></dl><ul class="key"><li><b>Lever arm.</b> Reduced RA error by redesigning parts to bring the dec and RA axes closer together.</li><li><b>Drivetrain.</b> Reduced backlash with precision gearboxes and rebuilt strain-wave units; recalculated OnStep to 8,888.89 steps per degree.</li><li><b>Wedge.</b> Stopped the wedge interface from bending by replacing a printed dovetail with a carbon fiber sandwich.</li><li><b>Manufacturing.</b> Prepared tolerance drawings with the team for CNC machining; loosened a bearing bore to +0.1/−0 mm in review.</li></ul><p class="used"><b>Tools</b>SolidWorks · OnStep · Strain-wave gearing · Tolerance drawings · NINA · PHD2</p></div><div class="ev"><div class="box">
@@ -133,8 +132,7 @@
  <div class="cols"><div class="rec"><dl class="sum"><dt>Goal</dt><dd>A 180 cm V-tail that flies GPS missions and eventually lands itself.</dd><dt>My role</dt><dd>Solo: airframe, composite wing, powertrain testing and INAV setup.</dd><dt>Result</dt><dd>Flew a full autonomous Return-to-Home; root-caused the later crash. The fuselage is being rebuilt.</dd></dl><ul class="key"><li><b>Wing.</b> Built a high-lift S1221 wing to carry the autonomy hardware: hot-wire foam cores, carbon spar, fiberglass skin.</li><li><b>Balance.</b> Moved the CG forward by replacing a 250 g printed tail with a Depron V-tail.</li><li><b>Roll drift.</b> Fixed a roll drift by tracing it to a heavy wing panel and GPS placement, then rebalancing.</li><li><b>Failure.</b> Root-caused the crash to a failed glue repair on the tail mount. Lesson: never field-fix a primary structural joint. <a href="#lessons">Failure report</a></li></ul><p class="used"><b>Tools</b>Hot-wire cutting · Fiberglass layup · 3D printing · Thrust testing · INAV</p></div><div class="ev"><div class="box">
   <h3>Thrust stand: static thrust at ~50% throttle (g)</h3>
   <div class="tchart" id="tchart"></div>
-  <!-- TODO(Daniel): these are approximate chart readings. Replace with exact thrust-stand values if you have the logs (THRUST in js/main.js and this sentence). -->
-  <p class="note">Approximate, read from my test-stand charts. 7×3.5×3 prop: about 690 g on 3S, 1,010 g on 4S. 9×4.7×2 prop: about 930 g on 3S, 995 g on 4S. 8×6×2 prop: about 600 g on 3S.</p>
+  <p class="note">Estimates from my test stand at about 50% throttle. 7×3.5×3 prop: about 690 g on 3S, 1,010 g on 4S. 9×4.7×2 prop: about 930 g on 3S, 995 g on 4S. 8×6×2 prop: about 600 g on 3S.</p>
  </div></div></div>
 </div></section>
 
@@ -145,8 +143,6 @@
   <article class="box fail">
    <span class="cn">DBS-150 · Project 03</span>
    <h4>A 90 mm error in the master CAD</h4>
-   <!-- TODO(Daniel): add how you traced it (what you measured or compared), and which parts changed in the fix. -->
-   <!-- TODO(Daniel): the lesson line below is a draft written from the facts on this page. Replace it with your own words. -->
    <dl class="sum">
     <dt>Problem</dt><dd>At first light the telescope could not reach focus.</dd>
     <dt>How I found it</dt><dd>Traced the miss to a 90 mm light-path error in the master CAD.</dd>
@@ -157,7 +153,6 @@
   <article class="box fail">
    <span class="cn">Kestrel · Project 05</span>
    <h4>A glue repair on the tail mount</h4>
-   <!-- TODO(Daniel): add how you traced the crash to the repair (wreckage, flight log, video). -->
    <dl class="sum">
     <dt>Problem</dt><dd>After a full autonomous Return-to-Home, Kestrel crashed on a later flight.</dd>
     <dt>How I found it</dt><dd>Root-caused the crash to a temporary glue repair on the tail mount that failed.</dd>
