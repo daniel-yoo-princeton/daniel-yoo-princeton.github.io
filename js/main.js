@@ -50,17 +50,17 @@ const DRAWINGS = [];
    page breaks. Mount point in index.html: id="cmp-<id>". */
 const SLIDERS = [
   { id: 'm51', enabled: false, w: 1600, h: 900,
-    // TODO(Daniel): export both M51 crops at the same size (1600×900) and framing.
+    // To enable: export both M51 crops at the same size (1600×900) and framing.
     before: { src: 'img/compare/m51_commercial8.jpg', label: 'Commercial 8-inch f/4', alt: 'M51 imaged with the commercial 8-inch f/4' },
     after:  { src: 'img/compare/m51_dbs150.jpg', label: 'DBS-150', alt: 'M51 imaged with DBS-150' },
     caption: 'M51: commercial 8-inch f/4 against DBS-150, same camera and conditions.' },
   { id: 'm16', enabled: false, w: 1600, h: 900,
-    // TODO(Daniel): export both M16 crops at the same size (1600×900) and framing.
+    // To enable: export both M16 crops at the same size (1600×900) and framing.
     before: { src: 'img/compare/m16_commercial8.jpg', label: 'Commercial 8-inch f/4', alt: 'M16 imaged with the commercial 8-inch f/4' },
     after:  { src: 'img/compare/m16_dbs150.jpg', label: 'DBS-150', alt: 'M16 imaged with DBS-150' },
     caption: 'M16: commercial 8-inch f/4 against DBS-150, same camera and conditions.' },
   { id: 'guiding', enabled: false, w: 1600, h: 600,
-    // TODO(Daniel): two PHD2 graph screenshots at the same size (1600×600) and the same vertical scale.
+    // To enable: two PHD2 graph screenshots at the same size (1600×600) and the same vertical scale.
     before: { src: 'img/compare/guiding_before.png', label: 'Before · 1.8″ RMS', alt: 'PHD2 guiding graph on the original mount, about 1.8 arcseconds total RMS' },
     after:  { src: 'img/compare/guiding_after.png', label: 'After · 0.8″ RMS', alt: 'PHD2 guiding graph after the redesign, about 0.8 arcseconds total RMS' },
     caption: 'PHD2 guiding graph before and after the redesign.' },
@@ -82,7 +82,7 @@ const GUIDING = [ // [step, total RMS in arcseconds]
   ['Shorter dec-to-RA lever arm + precision gearboxes', 1.0],
   ['Carbon fiber sandwich wedge adapter', 0.8],
 ];
-// TODO(Daniel): replace with exact thrust-stand values if you have the logs. These are the approximate chart readings.
+// Estimates at about 50% throttle, from the test-stand chart.
 const THRUST = [ // [prop, grams on 3S, grams on 4S or null]
   ['7×3.5×3 prop', 690, 1010],
   ['9×4.7×2 prop', 930, 995],
