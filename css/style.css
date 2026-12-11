@@ -115,3 +115,7 @@ footer .links{margin-top:6px}
 .teamfig{margin:14px 0 0;max-width:300px}
 .teamfig img{border-radius:4px}
 .teamfig figcaption{margin-top:6px;font-size:13.5px;color:var(--mute)}
+/* white-background Fusion renders */
+.pics .ph.wr{background:#fff;border:1px solid var(--line)}
+.pics .ph.wr img{object-fit:contain}
+.pics .ph.wr.g{background:#e2e6ec;border-color:#e2e6ec}
