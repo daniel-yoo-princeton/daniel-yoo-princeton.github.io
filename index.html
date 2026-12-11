@@ -3,198 +3,226 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Daniel Yoo Portfolio</title>
-<meta name="description" content="Daniel Yoo: aerospace &amp; mechanical engineering portfolio. Astrographs, a strain-wave EQ mount, the Kestrel autonomous UAV, and astrophotography.">
-<meta property="og:title" content="Daniel Yoo Engineering Portfolio">
-<meta property="og:description" content="Telescopes, mounts and aircraft I designed, simulated, built and tested.">
-<meta property="og:image" content="https://daniel-yoo-princeton.github.io/img/a_veilw.jpg">
+<title>Daniel Yoo | Engineering Portfolio</title>
+<meta name="description" content="Daniel Yoo, aerospace and mechanical engineering at Princeton. Telescope mounts, 3D-printed imaging telescopes and an autonomous UAV, with CAD, FEA and test results.">
+<meta property="og:title" content="Daniel Yoo | Engineering Portfolio">
+<meta property="og:description" content="Telescope mounts, printed imaging telescopes and an autonomous UAV, with CAD, FEA and test results.">
+<meta property="og:image" content="https://daniel-yoo-princeton.github.io/img/p_wedge.jpg">
 <meta property="og:type" content="website">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 <script src="js/main.js" defer></script>
 </head>
 <body>
-<div class="runhead"><span>DANIEL YOO · ENGINEERING PORTFOLIO</span><span>iamhappydaniel@gmail.com · linkedin.com/in/daniel-yoo-princeton</span></div>
-<nav aria-label="Sections"><div class="wrap"><b>Daniel Yoo</b><a href="#work">Work</a><a href="#dbs">DBS-114</a><a href="#mount">Mount</a><a href="#dbs150">DBS-150</a><a href="#corvus">CORVUS-114</a><a href="#uav">Kestrel</a><a href="#lessons">Lessons</a><a href="#drawings" data-nav="drawings" hidden>Drawings</a><a href="#astro">Astro</a><a href="#teams">Teams</a><a href="#contact">Contact</a></div></nav>
-
-<header class="cover">
-<div class="hero">
- <div class="cvbg" aria-hidden="true"><picture><source type="image/webp" srcset="img/a_veilw-640.webp 640w, img/a_veilw-1280.webp 1280w, img/a_veilw.webp 2200w" sizes="(max-width:1000px) 100vw, 74vw"><img class="scr" src="img/a_veilw.jpg" alt="" width="2200" height="1192" fetchpriority="high" decoding="async"></picture><img class="pr" src="img/cover_bg_print.jpg" alt="" width="2000" height="1000" loading="lazy"></div>
- <div class="wrap">
- <div class="cv">
-  <div class="cvt">
-   <p class="eyebrow">Engineering portfolio · 2026</p>
-   <h1>Daniel Yoo</h1>
-   <p class="lede"><b>Aerospace &amp; mechanical engineering, Princeton University.</b> I design, simulate, build and test telescopes, mounts and aircraft, then iterate until the data says they work.</p>
-   <div class="contact">
-    <a class="btn main" href="mailto:iamhappydaniel@gmail.com">iamhappydaniel@gmail.com</a>
-    <a class="btn" href="https://www.linkedin.com/in/daniel-yoo-princeton">LinkedIn</a>
-    <a class="btn" href="Daniel_Yoo_Portfolio.pdf" download>Download PDF</a>
-   </div>
-  </div>
-  <p class="credit">Background: Western Veil Nebula, imaged with my DBS-114 V2 · <span data-astro-time="veilw">7 h</span></p>
- </div>
- <div class="strip" aria-label="Headline results">
-  <div class="heads">
-   <a href="#mount"><b class="s">1.8″ → 0.8″</b><span>Guiding error, RMS · strain-wave mount, measured in PHD2</span></a>
-   <a href="#dbs"><b>0.094 mm</b><span>Peak spider deflection · DBS-114, FEA</span></a>
-   <a href="#astro"><b>19 h</b><span>SHO image of IC 410 · taken with DBS-114</span></a>
-  </div>
-  <p class="avail"><i></i>Seeking aerospace, mechanical and hardware internships · Summer 2027 + off-cycle</p>
- </div>
- </div>
-</div>
 <div class="wrap">
- <div class="index" id="work">
-  <div class="head"><h2>Selected work</h2><p>Five hardware projects · design, simulation, build and test</p></div>
-  <div class="cards">
-  <a class="card" href="#dbs"><div class="th"><picture><source type="image/webp" srcset="img/p_dbs114_field-640.webp 640w, img/p_dbs114_field.webp 1600w" sizes="(max-width:600px) 100vw, (max-width:1000px) 50vw, 250px"><img src="img/p_dbs114_field.jpg" alt="DBS-114 telescope on the strain-wave mount outdoors" width="1600" height="870" loading="lazy" decoding="async"></picture></div><div class="tx"><div class="cr"><span class="cn">01</span><span class="status built">Built &amp; tested</span></div><h3>DBS-114 astrograph</h3><p>Printed f/3.95 imaging telescope; founded and led the team.</p></div></a>
-  <a class="card" href="#mount"><div class="th"><picture><source type="image/webp" srcset="img/p_wedge-640.webp 640w, img/p_wedge.webp 1292w" sizes="(max-width:600px) 100vw, (max-width:1000px) 50vw, 250px"><img src="img/p_wedge.jpg" alt="Red CNC wedge and carbon tubes of the strain-wave mount" width="1292" height="713" loading="lazy" decoding="async"></picture></div><div class="tx"><div class="cr"><span class="cn">02</span><span class="status built">Built &amp; tested</span></div><h3>Strain-wave EQ mount</h3><p>Guiding error cut from 1.8″ to 0.8″ RMS.</p></div></a>
-  <a class="card" href="#dbs150"><div class="th"><picture><source type="image/webp" srcset="img/p_dbs150_day-640.webp 640w, img/p_dbs150_day.webp 1292w" sizes="(max-width:600px) 100vw, (max-width:1000px) 50vw, 250px"><img src="img/p_dbs150_day.jpg" alt="DBS-150 telescope on the strain-wave mount in daylight" width="1292" height="705" loading="lazy" decoding="async"></picture></div><div class="tx"><div class="cr"><span class="cn">03</span><span class="status built">Built &amp; tested</span></div><h3>DBS-150 astrograph</h3><p>6-inch f/4 that beat a commercial 8-inch.</p></div></a>
-  <a class="card" href="#corvus"><div class="th"><picture><source type="image/webp" srcset="img/r_corvus-640.webp 640w, img/r_corvus.webp 2000w" sizes="(max-width:600px) 100vw, (max-width:1000px) 50vw, 250px"><img src="img/r_corvus.jpg" alt="CAD render of the CORVUS-114 truss telescope on its rocker mount" width="2000" height="1125" loading="lazy" decoding="async"></picture></div><div class="tx"><div class="cr"><span class="cn">04</span><span class="status design">In design</span></div><h3>CORVUS-114</h3><p>Fully printable 900 mm telescope, sized by FEA.</p></div></a>
-  <a class="card" href="#uav"><div class="th"><picture><source type="image/webp" srcset="img/uav_full-640.webp 640w, img/uav_full.webp 1387w" sizes="(max-width:600px) 100vw, (max-width:1000px) 50vw, 250px"><img src="img/uav_full.jpg" alt="Kestrel UAV assembled on a wooden deck" width="1387" height="768" loading="lazy" decoding="async"></picture></div><div class="tx"><div class="cr"><span class="cn">05</span><span class="status testing">Testing</span></div><h3>Kestrel UAV</h3><p>Autonomous 180 cm V-tail that flew autonomous Return-to-Home.</p></div></a>
+
+<header>
+ <div class="top">
+  <div>
+   <h1>Daniel Yoo</h1>
+   <p class="sub">Aerospace and Mechanical Engineering, Princeton University · Class of 2030</p>
   </div>
+  <p class="links">
+   <a href="mailto:iamhappydaniel@gmail.com">iamhappydaniel@gmail.com</a>
+   <a href="https://www.linkedin.com/in/daniel-yoo-princeton">LinkedIn</a>
+   <a href="Daniel_Yoo_Resume.pdf">Résumé (PDF)</a>
+   <a href="Daniel_Yoo_Portfolio.pdf">Portfolio (PDF)</a>
+  </p>
  </div>
-</div></header>
+ <p class="seek">Most of my projects are telescopes and the mount that carries them, and I want to work on space telescope structures. I am looking for a Summer 2027 internship in aerospace or mechanical engineering.</p>
+ <ul class="jump" aria-label="Projects">
+  <li><a href="#mount">Strain-wave mount</a></li>
+  <li><a href="#dbs150">DBS-150</a></li>
+  <li><a href="#dbs114">DBS-114</a></li>
+  <li><a href="#kestrel">Kestrel UAV</a></li>
+  <li><a href="#corvus">CORVUS-114</a></li>
+  <li><a href="#images">Images</a></li>
+  <li><a href="#teams">Teams and skills</a></li>
+ </ul>
+</header>
 
 <main>
-<section class="proj" id="dbs"><div class="wrap">
- <header class="ph">
-  <span class="kick"><span class="n">01</span><span class="status built">Built &amp; tested</span><em>Founder &amp; project lead</em>DBS team · Nov 2025 – May 2026</span>
-  <h2>DBS-114 imaging astrograph</h2>
-  <p class="out">A mostly 3D-printed f/3.95 imaging telescope that proved low-cost astrophotography optics work</p>
-  <div class="stats"><div><b>$3,000</b><span>Keller Center grant</span></div><div><b>f/3.95</b><span>114 mm primary</span></div><div><b class=s>0.094 mm</b><span>peak spider deflection, FEA</span></div></div>
- </header>
- <div class="lead trio" style="grid-template-columns:1.839fr 1.485fr 1.813fr;--r:5.136"><figure><div class="plate"><picture><source type="image/webp" srcset="img/p_dbs114_field-640.webp 640w, img/p_dbs114_field.webp 1600w" sizes="(max-width:600px) 100vw, 34vw"><img src="img/p_dbs114_field.jpg" alt="DBS-114, a black 3D-printed Newtonian telescope with camera, guide scope and focuser motor, on the strain-wave mount in a backyard at dusk" width="1600" height="870" loading="lazy" decoding="async"></picture></div><figcaption>DBS-114 in the field with camera, guider and focuser motor.</figcaption></figure><figure><div class="plate"><picture><source type="image/webp" srcset="img/x_dbs114-640.webp 640w, img/x_dbs114.webp 1783w" sizes="(max-width:600px) 100vw, 34vw"><img src="img/x_dbs114.jpg" alt="Exploded CAD render of DBS-114 along the optical axis: dew shield, spider and secondary mirror, printed tube, linear-rail focuser, primary mirror, mirror cell with collimation springs, and cooling fan" width="1783" height="1201" loading="lazy" decoding="async"></picture></div><figcaption>Exploded CAD: spider, secondary, linear-rail focuser, mirror cell, collimation springs and cooling fan.</figcaption></figure><figure><div class="plate"><picture><source type="image/webp" srcset="img/a_tadpole-640.webp 640w, img/a_tadpole.webp 1200w" sizes="(max-width:600px) 100vw, 34vw"><img src="img/a_tadpole.jpg" alt="IC 410 Tadpole Nebula imaged with DBS-114: a blue core ringed by orange gas, with the two tadpole-shaped dust streamers" width="1200" height="662" loading="lazy" decoding="async"></picture></div><figcaption>Result: IC 410 Tadpole Nebula, SHO, <span data-astro-time="tadpole">19 h</span>.</figcaption></figure></div>
- <div class="cols"><div class="rec"><dl class="sum"><dt>Goal</dt><dd>Prove a good imaging telescope can be 3D-printed at low cost.</dd><dt>My role</dt><dd>Founded and led the 3-person DBS team; led the CAD, FEA and OnStep firmware.</dd><dt>Result</dt><dd>Imaged the Veil Nebula for <span data-astro-time="veilw">7 h</span> under both dark and city skies.</dd></dl><ul class="key"><li><b>Stiffness.</b> Reduced flex under camera weight by moving the focuser to the bottom of the tube.</li><li><b>Spider.</b> Replaced a 3-vane carbon spider that bloated bright stars with a printed 4-vane design; SolidWorks FEA showed 0.094 mm peak deflection, safety factor above 120.</li><li><b>Thermal.</b> Kept the mirror dew-free by designing a fan nozzle from ANSYS CFD airflow results.</li></ul><p class="used"><b>Tools</b>SolidWorks CAD &amp; FEA · ANSYS CFD · OnStep · 3D printing · PixInsight</p></div><div class="ev"><div class="box">
-  <h3>Focuser: four designs to get stiff and smooth</h3>
-  <div class="steps">
-   <div><b>Rack &amp; pinion</b><span>Stuck and twisted under side load</span></div>
-   <div><b>Helical thread</b><span>Enough clearance to stop binding left too much slack</span></div>
-   <div><b>Ball helicoid</b><span>Low play, but hand-sanded to fit</span></div>
-   <div class="win"><b>Linear rail</b><span>Two rails, lead screw and motor: chosen</span></div>
+
+<section class="proj" id="mount">
+ <h2>Strain-wave telescope mount <span>· DBS team, Princeton</span></h2>
+ <p class="meta">Project lead · Nov 2025 – May 2026 · Built and tested. My part: the SolidWorks redesign, the drivetrain and the OnStep setup. A teammate led the CNC wedge.</p>
+ <div class="pics">
+  <figure><div class="ph cover"><picture><source type="image/webp" srcset="img/p_wedge-640.webp 640w, img/p_wedge.webp 1292w" sizes="(max-width:820px) 100vw, 360px"><img src="img/p_wedge.jpg" alt="Red CNC-machined wedge with an altitude knob, carbon fiber axis tubes and black printed drive housings" width="1292" height="713" loading="lazy"></picture></div><figcaption>Machined wedge, carbon axis tubes and printed drive housings.</figcaption></figure>
+  <figure><div class="ph"><picture><source type="image/webp" srcset="img/x_mount-640.webp 640w, img/x_mount.webp 1206w" sizes="(max-width:820px) 100vw, 360px"><img src="img/x_mount.jpg" alt="Exploded CAD of the mount: stepper motors, gearboxes, red clamp flanges, strain-wave drives, bearings and base" width="1206" height="1686" loading="lazy"></picture></div><figcaption>Exploded CAD: strain-wave drives, stepper gearboxes, clamp flanges.</figcaption></figure>
+  <figure><div class="ph"><div class="chart" role="img" aria-label="Guiding error, total RMS: 1.8 arcseconds on the original mount, 1.0 after the shorter lever arm and precision gearboxes, 0.8 after the carbon fiber wedge adapter">
+   <span class="t">Guiding error, total RMS</span>
+   <div><p>Original mount, first light</p><div class="row"><i style="width:80%"></i><b>1.8″</b></div></div>
+   <div><p>Shorter lever arm + precision gearboxes</p><div class="row"><i style="width:44%"></i><b>1.0″</b></div></div>
+   <div><p>Carbon fiber wedge adapter</p><div class="row last"><i style="width:36%"></i><b>0.8″</b></div></div>
+  </div></div><figcaption>Measured in PHD2 after each change.</figcaption></figure>
+ </div>
+ <div class="cols">
+  <div><h3>Goal</h3><ul>
+   <li>Guide DBS-114 well enough for its fine pixel scale. The original mount guided at 1.8″ RMS.</li>
+   <li>Carry both DBS-114 and DBS-150.</li>
+  </ul></div>
+  <div><h3>What I did</h3><ul>
+   <li>Redesigned parts to bring the RA and dec axes closer together, which shortened the lever arm.</li>
+   <li>Fitted precision gearboxes and rebuilt the strain-wave units to cut backlash, then set OnStep to 8,888.89 steps per degree.</li>
+   <li>Replaced a printed dovetail at the wedge, which bent under load, with a carbon fiber sandwich.</li>
+   <li>Made tolerance drawings for CNC machining with the team. In review we opened a bearing bore to +0.1/−0 mm.</li>
+  </ul></div>
+  <div><h3>Result</h3><ul>
+   <li>Total guiding error went from 1.8″ to 0.8″ RMS, measured in PHD2.</li>
+   <li>The mount now carries both team telescopes.</li>
+  </ul></div>
+ </div>
+</section>
+
+<section class="proj" id="dbs150">
+ <h2>DBS-150 imaging telescope <span>· DBS team, Princeton</span></h2>
+ <p class="meta">Project lead · 2026 · Built and tested. My part: led the project, designed the spider with FEA and diagnosed the optics.</p>
+ <div class="pics">
+  <figure><div class="ph cover"><picture><source type="image/webp" srcset="img/p_dbs150_day-640.webp 640w, img/p_dbs150_day.webp 1292w" sizes="(max-width:820px) 100vw, 360px"><img src="img/p_dbs150_day.jpg" alt="DBS-150, a black 3D-printed 6-inch Newtonian with its camera, on the strain-wave mount and pier in daylight" width="1292" height="705" loading="lazy"></picture></div><figcaption>DBS-150 on the strain-wave mount.</figcaption></figure>
+  <figure><div class="ph"><picture><source type="image/webp" srcset="img/x_dbs150-640.webp 640w, img/x_dbs150.webp 1800w" sizes="(max-width:820px) 100vw, 360px"><img src="img/x_dbs150.jpg" alt="Exploded CAD of DBS-150: dew shield, steel-vane spider, printed tube sections, carbon truss rods, primary mirror and whiffletree cell" width="1800" height="1210" loading="lazy"></picture></div><figcaption>Exploded CAD: steel-vane spider, carbon truss, whiffletree mirror cell.</figcaption></figure>
+  <figure><div class="ph"><div class="fea4">
+   <img src="img/fea_spider_a-640.webp" alt="Spider candidate A, displacement plot" width="640" height="620" loading="lazy">
+   <img src="img/fea_spider_b-640.webp" alt="Spider candidate B, displacement plot" width="640" height="569" loading="lazy">
+   <img src="img/fea_spider_c-640.webp" alt="Spider candidate C, displacement plot" width="640" height="642" loading="lazy">
+   <img src="img/fea_spider_d-640.webp" alt="Spider candidate D, von Mises stress plot" width="640" height="711" loading="lazy">
+  </div></div><figcaption>Spider FEA: four candidates under 10 lb at 45°.</figcaption></figure>
+ </div>
+ <div class="cols">
+  <div><h3>Goal</h3><ul>
+   <li>A 150 mm f/4 imaging telescope that fixes the flaws we found in a stock telescope.</li>
+  </ul></div>
+  <div><h3>What I did</h3><ul>
+   <li>Compared four spider designs in FEA at 10 lb and 45°, then chose a 4-vane steel spider 30 mm deep.</li>
+   <li>Held the optics on four 15 mm carbon fiber tubes instead of a steel tube, to limit focus drift as the temperature drops.</li>
+   <li>Found the collimation shifting under gravity with an autocollimator, then fixed the whiffletree, the retaining ring and the pinch points.</li>
+  </ul></div>
+  <div><h3>Result</h3><ul>
+   <li>Sharper stars and cleaner dust lanes than a commercial 8-inch f/4 on M16 and M51.</li>
+   <li>72 hours on Sh2-124 (in the images below).</li>
+  </ul></div>
+ </div>
+ <p class="miss"><b>What went wrong:</b> at first light the telescope could not reach focus. I traced it to a 90 mm light-path error in our master CAD and corrected the model. Now I check the CAD light path against the real optics before anything gets built.</p>
+</section>
+
+<section class="proj" id="dbs114">
+ <h2>DBS-114 imaging telescope <span>· DBS team, Princeton</span></h2>
+ <p class="meta">Founder and lead of a 3-person team · $3,000 Keller Center grant · Nov 2025 – May 2026 · Built and tested. My part: ran the team (tasks, meetings, budget) and did the CAD, FEA and OnStep firmware.</p>
+ <div class="pics">
+  <figure><div class="ph cover"><picture><source type="image/webp" srcset="img/p_dbs114_field-640.webp 640w, img/p_dbs114_field.webp 1600w" sizes="(max-width:820px) 100vw, 360px"><img src="img/p_dbs114_field.jpg" alt="DBS-114, a black 3D-printed Newtonian with camera, guide scope and focuser motor, on the mount at dusk" width="1600" height="870" loading="lazy"></picture></div><figcaption>DBS-114 in the field with camera, guide scope and focuser motor.</figcaption></figure>
+  <figure><div class="ph"><picture><source type="image/webp" srcset="img/x_dbs114-640.webp 640w, img/x_dbs114.webp 1783w" sizes="(max-width:820px) 100vw, 360px"><img src="img/x_dbs114.jpg" alt="Exploded CAD of DBS-114: dew shield, spider and secondary, printed tube, linear-rail focuser, primary mirror, mirror cell and cooling fan" width="1783" height="1201" loading="lazy"></picture></div><figcaption>Exploded CAD: spider, linear-rail focuser, mirror cell, cooling fan.</figcaption></figure>
+  <figure><div class="ph cover"><picture><source type="image/webp" srcset="img/a_tadpole-640.webp 640w, img/a_tadpole.webp 1200w" sizes="(max-width:820px) 100vw, 360px"><img src="img/a_tadpole.jpg" alt="IC 410 Tadpole Nebula taken with DBS-114: blue core, orange gas and two dust streamers" width="1200" height="662" loading="lazy"></picture></div><figcaption>IC 410, 19 hours with DBS-114.</figcaption></figure>
+ </div>
+ <div class="cols">
+  <div><h3>Goal</h3><ul>
+   <li>Show that a good 114 mm f/3.95 imaging telescope can be mostly 3D-printed at low cost.</li>
+  </ul></div>
+  <div><h3>What I did</h3><ul>
+   <li>Replaced a 3-vane carbon spider that bloated bright stars with a printed 4-vane design.</li>
+   <li>Moved the focuser to the bottom of the tube to reduce flex under the camera's weight.</li>
+   <li>Went through rack and pinion, helical thread and ball helicoid focusers before settling on two linear rails with a lead screw and motor.</li>
+   <li>Shaped a fan nozzle from ANSYS CFD airflow results to keep the mirror free of dew.</li>
+  </ul></div>
+  <div><h3>Result</h3><ul>
+   <li>Spider: 0.094 mm peak deflection and 2.25 MPa peak stress, safety factor above 120 (SolidWorks FEA prediction).</li>
+   <li>Imaged the Western Veil for 7 hours under both dark and city skies.</li>
+  </ul></div>
+ </div>
+</section>
+
+<section class="proj" id="kestrel">
+ <h2>Kestrel autonomous UAV <span>· Independent</span></h2>
+ <p class="meta">Solo build · Jun 2026 – present · Has flown. Fuselage being rebuilt.</p>
+ <div class="pics">
+  <figure><div class="ph cover"><picture><source type="image/webp" srcset="img/uav_full-640.webp 640w, img/uav_full.webp 1387w" sizes="(max-width:820px) 100vw, 360px"><img src="img/uav_full.jpg" alt="Kestrel assembled on a deck: 180 cm grey camouflage wing, slim fuselage, carbon tail boom and white V-tail" width="1387" height="768" loading="lazy"></picture></div><figcaption>Kestrel assembled: 180 cm wing, carbon boom, V-tail.</figcaption></figure>
+  <figure><div class="ph"><picture><source type="image/webp" srcset="img/x_kestrel-640.webp 640w, img/x_kestrel.webp 2000w" sizes="(max-width:820px) 100vw, 360px"><img src="img/x_kestrel.jpg" alt="Exploded CAD of Kestrel: wing, two-piece fuselage, GPS mast, motor and V-tail on a carbon boom" width="2000" height="974" loading="lazy"></picture></div><figcaption>Exploded CAD: wing, two-piece fuselage, GPS mast, V-tail.</figcaption></figure>
+  <figure><div class="ph cover"><picture><source type="image/webp" srcset="img/uav_layup_c-640.webp 640w, img/uav_layup_c.webp 1190w" sizes="(max-width:820px) 100vw, 360px"><img src="img/uav_layup_c.jpg" alt="Resin brushed onto fiberglass cloth over the foam wing core" width="1190" height="876" loading="lazy"></picture></div><figcaption>Fiberglass layup over the hot-wire foam wing core.</figcaption></figure>
+ </div>
+ <div class="cols">
+  <div><h3>Goal</h3><ul>
+   <li>A 180 cm V-tail plane that flies GPS missions on its own and later lands itself.</li>
+  </ul></div>
+  <div><h3>What I did</h3><ul>
+   <li>Built a high-lift S1221 wing from hot-wire foam cores, a carbon spar and a fiberglass skin.</li>
+   <li>Thrust-tested three propellers on 3S and 4S packs. The best gave about 1,010 g at half throttle.</li>
+   <li>Swapped a 250 g printed tail for a Depron V-tail to move the CG forward.</li>
+   <li>Traced a roll drift to a heavy wing panel and the GPS position, then rebalanced.</li>
+   <li>Set up INAV with GPS and telemetry.</li>
+  </ul></div>
+  <div><h3>Result</h3><ul>
+   <li>Flew a full autonomous Return-to-Home at 1,300 g all-up weight.</li>
+  </ul></div>
+ </div>
+ <p class="miss"><b>What went wrong:</b> on a later flight the tail mount let go and the plane crashed. The cause was a glue repair I had made in the field. The new fuselage seats the carbon boom deeper, and I no longer patch primary structural joints in the field.</p>
+</section>
+
+<section class="proj" id="corvus">
+ <h2>CORVUS-114 printed telescope <span>· Independent</span></h2>
+ <p class="meta">Solo design · Nov 2026 – present · In design. Nothing built at full size yet.</p>
+ <div class="pics n2">
+  <figure><div class="ph" id="corvus-viewer"><picture><source type="image/webp" srcset="img/r_corvus-640.webp 640w, img/r_corvus.webp 2000w" sizes="(max-width:820px) 100vw, 360px"><img src="img/r_corvus.jpg" alt="CAD render of CORVUS-114: open truss Newtonian with printed cage rings on a plywood rocker mount" width="2000" height="1125" loading="lazy"></picture></div><figcaption>CAD assembly in Autodesk Fusion. <button type="button" class="mvbtn" id="mvbtn" hidden>Open the 3D model</button></figcaption></figure>
+  <figure><div class="ph"><picture><source type="image/webp" srcset="img/corvus_modal_fea-640.webp 640w, img/corvus_modal_fea.webp 1418w" sizes="(max-width:820px) 100vw, 360px"><img src="img/corvus_modal_fea.jpg" alt="Modal analysis of CORVUS-114: first mode, largest motion at the upper cage" width="1418" height="840" loading="lazy"></picture></div><figcaption>Modal FEA: first mode about 13.8 Hz, at the upper cage.</figcaption></figure>
+ </div>
+ <div class="cols">
+  <div><h3>Goal</h3><ul>
+   <li>A 114 mm f/7.9 (900 mm) visual telescope that prints on a home printer and holds collimation.</li>
+  </ul></div>
+  <div><h3>What I did</h3><ul>
+   <li>Designed every structural part in PETG-CF to print without supports.</li>
+   <li>Set part masses from static and modal FEA on the spider, mirror cell and focuser (Fusion Simulation, CalculiX).</li>
+   <li>Printed test coupons to tune thread, bore and tube-socket clearances.</li>
+  </ul></div>
+  <div><h3>Result</h3><ul>
+   <li>First vibration mode about 13.8 Hz (FEA prediction).</li>
+   <li>Fit coupons printed. Tests on the full telescope have not been run.</li>
+  </ul></div>
+ </div>
+</section>
+
+<section class="proj" id="images">
+ <h2>Images taken with these telescopes</h2>
+ <p class="meta">Long exposures stacked over many nights. Select an image to open it full size.</p>
+ <div class="astro">
+  <figure><a href="img/a_veilw.jpg"><img src="img/a_veilw-640.webp" alt="Western Veil Nebula, red and teal filaments" width="640" height="347" loading="lazy"></a><figcaption>Western Veil · DBS-114 · 7 h</figcaption></figure>
+  <figure><a href="img/a_sh2124.jpg"><img src="img/a_sh2124-640.webp" alt="Sh2-124, gold and green core with dark dust lanes in blue gas" width="640" height="356" loading="lazy"></a><figcaption>Sh2-124 · DBS-150 · 72 h</figcaption></figure>
+  <figure><a href="img/a_leo.jpg"><img src="img/a_leo-640.webp" alt="Leo Triplet, three spiral galaxies" width="640" height="355" loading="lazy"></a><figcaption>Leo Triplet · DBS-150 · 54 h</figcaption></figure>
+  <figure><a href="img/a_simeis.jpg"><img src="img/a_simeis-640.webp" alt="Simeis 147, web of thin red and blue filaments" width="640" height="349" loading="lazy"></a><figcaption>Simeis 147 · DBS-150 · 35 h</figcaption></figure>
+ </div>
+</section>
+
+<section class="proj" id="teams">
+ <div class="two">
+  <div>
+   <h3>Princeton teams · Aug 2025 – May 2026</h3>
+   <ul>
+    <li><b>IREC rocketry</b>, aerodynamics and airbrake sub-team. ANSYS CFD on airbrake shapes for apogee control. Checked trajectories against flight telemetry.</li>
+    <li><b>Aero Princeton</b> (AIAA Design/Build/Fly). Lead test pilot. Ran low-Reynolds-number wind tunnel tests to calibrate flight-sim models.</li>
+    <li><b>Princeton Racing Electric</b>, composites and aerodynamics. Made and inspected carbon fiber parts. Modeled aero parts in Fusion.</li>
+    <li><b>Anime-Manga Princeton</b>. President of a 450-member club (vice president in 2025).</li>
+   </ul>
   </div>
- </div></div></div>
-</div></section>
-
-<section class="proj" id="mount"><div class="wrap">
- <header class="ph">
-  <span class="kick"><span class="n">02</span><span class="status built">Built &amp; tested</span><em>Project lead</em>DBS team · carries DBS-114 and DBS-150</span>
-  <h2>Strain-wave equatorial mount</h2>
-  <p class="out">Cut guiding error from 1.8″ to 0.8″ RMS through mechanical redesign</p>
-  <div class="stats"><div><b class=s>1.8″ → 0.8″</b><span>guiding error, RMS</span></div><div><b>8,888.89</b><span>OnStep steps per degree</span></div></div>
- </header>
- <div class="lead" style="grid-template-columns:1.812fr 0.715fr;--r:2.527"><figure><div class="plate"><picture><source type="image/webp" srcset="img/p_wedge-640.webp 640w, img/p_wedge.webp 1292w" sizes="(max-width:600px) 100vw, 70vw"><img src="img/p_wedge.jpg" alt="Close-up of the mount: a red-anodized CNC-machined wedge with an altitude adjustment knob, carbon fiber axis tubes and black printed drive housings" width="1292" height="713" loading="lazy" decoding="async"></picture></div><figcaption>The machined wedge, carbon axis tubes and printed drive housings.</figcaption></figure><figure><div class="plate"><picture><source type="image/webp" srcset="img/x_mount-640.webp 640w, img/x_mount.webp 1206w" sizes="(max-width:600px) 100vw, 28vw"><img src="img/x_mount.jpg" alt="Exploded CAD render of the strain-wave mount: both axes separated into stepper motor, gearbox, red clamp flanges, strain-wave drive, bearings and base" width="1206" height="1686" loading="lazy" decoding="async"></picture></div><figcaption>Exploded CAD: strain-wave drives, stepper gearboxes and clamp flanges.</figcaption></figure></div>
- <div class="cols"><div class="rec"><dl class="sum"><dt>Goal</dt><dd>Make the team's strain-wave mount accurate enough for DBS-114's fine pixel scale.</dd><dt>My role</dt><dd>Led the redesign: SolidWorks CAD, drivetrain and OnStep setup; a teammate led the CNC wedge.</dd><dt>Result</dt><dd>Cut total guiding error from about 1.8″ to 0.8″ RMS, measured in PHD2.</dd></dl><ul class="key"><li><b>Lever arm.</b> Reduced RA error by redesigning parts to bring the dec and RA axes closer together.</li><li><b>Drivetrain.</b> Reduced backlash with precision gearboxes and rebuilt strain-wave units; recalculated OnStep to 8,888.89 steps per degree.</li><li><b>Wedge.</b> Stopped the wedge interface from bending by replacing a printed dovetail with a carbon fiber sandwich.</li><li><b>Manufacturing.</b> Prepared tolerance drawings with the team for CNC machining; loosened a bearing bore to +0.1/−0 mm in review.</li></ul><p class="used"><b>Tools</b>SolidWorks · OnStep · Strain-wave gearing · Tolerance drawings · NINA · PHD2</p></div><div class="ev"><div class="box">
-  <h3>Guiding error, total RMS (arcseconds)</h3>
-  <div class="bars" id="gbars"></div>
-  <p class="note">Measured in PHD2: 1.8″ total RMS at first light on the original mount, 1.0″ after the shorter lever arm and precision gearboxes, 0.8″ with the carbon fiber sandwich wedge adapter.</p>
- </div>
- <figure class="cmpfig" id="cmp-guiding" hidden></figure>
- </div></div>
-</div></section>
-
-<section class="proj" id="dbs150"><div class="wrap">
- <header class="ph">
-  <span class="kick"><span class="n">03</span><span class="status built">Built &amp; tested</span><em>Project lead</em>DBS team · 2026</span>
-  <h2>DBS-150 imaging astrograph</h2>
-  <p class="out">Designed a 6-inch f/4 around a stock telescope's flaws; it outperformed a commercial 8-inch</p>
-  <div class="stats"><div><b>150 mm f/4</b><span>printed Newtonian</span></div><div><b>90 mm</b><span>CAD error found and fixed</span></div><div><b class=s>6″ &gt; 8″</b><span>beat a commercial 8-inch</span></div></div>
- </header>
- <div class="lead trio" style="grid-template-columns:1.833fr 1.488fr 1.799fr;--r:5.119"><figure><div class="plate"><picture><source type="image/webp" srcset="img/p_dbs150_day-640.webp 640w, img/p_dbs150_day.webp 1292w" sizes="(max-width:600px) 100vw, 34vw"><img src="img/p_dbs150_day.jpg" alt="DBS-150, a black 3D-printed 6-inch Newtonian with its camera attached, on the strain-wave mount and pier in daylight" width="1292" height="705" loading="lazy" decoding="async"></picture></div><figcaption>DBS-150 on the strain-wave mount, imaging train attached.</figcaption></figure><figure><div class="plate"><picture><source type="image/webp" srcset="img/x_dbs150-640.webp 640w, img/x_dbs150.webp 1800w" sizes="(max-width:600px) 100vw, 34vw"><img src="img/x_dbs150.jpg" alt="Exploded CAD render of DBS-150 along the optical axis: dew shield, steel-vane spider, printed tube sections, carbon truss rods, primary mirror and whiffletree mirror cell" width="1800" height="1210" loading="lazy" decoding="async"></picture></div><figcaption>Exploded CAD: steel-vane spider, carbon truss rods and whiffletree mirror cell.</figcaption></figure><figure><div class="plate"><picture><source type="image/webp" srcset="img/a_sh2124-640.webp 640w, img/a_sh2124.webp 1200w" sizes="(max-width:600px) 100vw, 34vw"><img src="img/a_sh2124.jpg" alt="Sh2-124 emission nebula imaged with DBS-150: a gold and green core crossed by dark dust lanes inside blue gas" width="1200" height="667" loading="lazy" decoding="async"></picture></div><figcaption>Result: Sh2-124, SHO, <span data-astro-time="sh2124">72 h</span>.</figcaption></figure></div>
- <div class="cols"><div class="rec"><dl class="sum"><dt>Goal</dt><dd>A 6-inch f/4 imaging scope that fixes every flaw we found in a stock telescope.</dd><dt>My role</dt><dd>Led the project, designed the spider with FEA and diagnosed the optics.</dd><dt>Result</dt><dd>Outperformed a commercial 8-inch f/4 on M16 and M51: sharper stars, cleaner dust lanes.</dd></dl><ul class="key"><li><b>Spider.</b> Selected a 4-vane steel spider, 30 mm deep, after FEA of candidate designs at 10 lb and 45°.</li><li><b>Truss.</b> Prevented thermal focus drift by carrying the optics on four 15 mm carbon fiber tubes instead of a steel tube.</li><li><b>CAD error.</b> Found and fixed a 90 mm light-path error in the master CAD after first light failed to reach focus. <a href="#lessons">Failure report</a></li><li><b>Collimation.</b> Diagnosed shift under gravity with an autocollimator; fixed the whiffletree, retaining ring and pinch points.</li></ul><p class="used"><b>Tools</b>CAD · FEA · Autocollimation · Carbon fiber · Stray-light control</p></div><div class="ev"><figure class="fea"><div class="fgrid"><div class="plate"><picture><source type="image/webp" srcset="img/fea_spider_a-640.webp 640w" sizes="(max-width:600px) 50vw, 10vw"><img src="img/fea_spider_a.jpg" alt="Spider FEA, candidate A: displacement plot of a 4-vane spider fixed at the vane tips, largest displacement at the central hub" width="745" height="722" loading="lazy" decoding="async"></picture></div><div class="plate"><picture><source type="image/webp" srcset="img/fea_spider_b-640.webp 640w" sizes="(max-width:600px) 50vw, 10vw"><img src="img/fea_spider_b.jpg" alt="Spider FEA, candidate B: displacement plot of a spider with paired vanes, largest displacement at the central hub" width="817" height="727" loading="lazy" decoding="async"></picture></div><div class="plate"><picture><source type="image/webp" srcset="img/fea_spider_c-640.webp 640w" sizes="(max-width:600px) 50vw, 10vw"><img src="img/fea_spider_c.jpg" alt="Spider FEA, candidate C: displacement plot of a 4-vane spider with wider vanes, largest displacement at the central hub" width="725" height="727" loading="lazy" decoding="async"></picture></div><div class="plate"><picture><source type="image/webp" srcset="img/fea_spider_d-640.webp 640w" sizes="(max-width:600px) 50vw, 10vw"><img src="img/fea_spider_d.jpg" alt="Spider FEA, candidate D: von Mises stress plot of a 4-vane spider, stress concentrated along the vanes and low in the hub" width="652" height="725" loading="lazy" decoding="async"></picture></div></div><figcaption>Spider FEA: four candidate designs under 10 lb at 45°, compared before choosing the final steel-vane spider.</figcaption></figure>
- <figure class="cmpfig" id="cmp-m51" hidden></figure>
- <figure class="cmpfig" id="cmp-m16" hidden></figure>
- </div></div>
-</div></section>
-
-<section class="proj" id="corvus"><div class="wrap">
- <header class="ph">
-  <span class="kick"><span class="n">04</span><span class="status design">In design</span><em>Personal project</em>Nov 2026 – present</span>
-  <h2>CORVUS-114 printed truss Newtonian</h2>
-  <p class="out">A fully printable 900 mm telescope, sized by static and modal FEA</p>
-  <div class="stats"><div><b class=s>13.8 Hz</b><span>first vibration mode, FEA</span></div><div><b>f/7.9</b><span>114 mm, 900 mm focal length</span></div><div><b>PETG-CF</b><span>designed support-free</span></div></div>
- </header>
- <div class="lead" style="grid-template-columns:1.778fr 1.688fr;--r:3.466"><figure><div class="plate mv" id="corvus-viewer"><picture><source type="image/webp" srcset="img/r_corvus-640.webp 640w, img/r_corvus.webp 2000w" sizes="(max-width:600px) 100vw, 50vw"><img src="img/r_corvus.jpg" alt="CAD render of CORVUS-114: an open truss Newtonian telescope with printed cage rings on aluminum-colored tubes, carried in a tall plywood rocker mount" width="2000" height="1125" loading="lazy" decoding="async"></picture></div><figcaption id="corvus-cap">CAD assembly in Autodesk Fusion, rendered.</figcaption></figure><figure><div class="plate"><picture><source type="image/webp" srcset="img/corvus_modal_fea-640.webp 640w, img/corvus_modal_fea.webp 1418w" sizes="(max-width:600px) 100vw, 50vw"><img src="img/corvus_modal_fea.jpg" alt="Fusion modal analysis of CORVUS-114 on its rocker mount: mode 1 displacement plot, largest motion at the upper cage, rocker box nearly still" width="1418" height="840" loading="lazy" decoding="async"></picture></div><figcaption>Modal study: first mode about 13.8 Hz at the upper cage.</figcaption></figure></div>
- <div class="cols solo"><div class="rec"><dl class="sum"><dt>Goal</dt><dd>A 900 mm visual telescope that prints on a home printer and holds collimation.</dd><dt>My role</dt><dd>Solo: full design, simulation and test plan.</dd><dt>Status</dt><dd>Design checked in static and modal FEA; fit-test coupons printed. Tests on the full telescope are planned, not yet run.</dd></dl><ul class="key"><li><b>Printability.</b> Designed every structural part in PETG-CF to print without supports.</li><li><b>Mass.</b> Set part masses from static and modal FEA (Fusion, CalculiX) on the spider, mirror cell and focuser.</li><li><b>Fit.</b> Tuned thread, bore and tube-socket clearances with printed test coupons before the full print.</li></ul><p class="used"><b>Tools</b>Autodesk Fusion · Fusion Simulation · CalculiX · PETG-CF printing</p></div></div>
-</div></section>
-
-<section class="proj" id="uav"><div class="wrap">
- <header class="ph">
-  <span class="kick"><span class="n">05</span><span class="status testing">Testing</span><em>Personal project</em>Jun 2026 – present</span>
-  <h2>Kestrel autonomous fixed-wing UAV</h2>
-  <p class="out">Flew and returned home autonomously; the crash that followed was traced to a field repair</p>
-  <div class="stats"><div><b>180 cm</b><span>V-tail wingspan</span></div><div><b>S1221</b><span>high-lift airfoil</span></div><div><b class=s>RTH</b><span>autonomous Return-to-Home</span></div></div>
- </header>
- <div class="lead trio" style="grid-template-columns:1.806fr 2.053fr 1.358fr;--r:5.218"><figure><div class="plate"><picture><source type="image/webp" srcset="img/uav_full-640.webp 640w, img/uav_full.webp 1387w" sizes="(max-width:600px) 100vw, 34vw"><img src="img/uav_full.jpg" alt="Kestrel fully assembled on a wooden deck: a 180 cm wing in grey digital camouflage, slim fuselage with nose propeller, carbon tail boom and white V-tail" width="1387" height="768" loading="lazy" decoding="async"></picture></div><figcaption>Kestrel fully assembled: 180 cm wing, carbon boom and V-tail.</figcaption></figure><figure><div class="plate"><picture><source type="image/webp" srcset="img/x_kestrel-640.webp 640w, img/x_kestrel.webp 2000w" sizes="(max-width:600px) 100vw, 34vw"><img src="img/x_kestrel.jpg" alt="Exploded CAD render of Kestrel: wing, two-piece fuselage, GPS mast, motor and propeller, and the V-tail on its carbon boom" width="2000" height="974" loading="lazy" decoding="async"></picture></div><figcaption>Exploded CAD: wing, two-piece fuselage, GPS mast, motor and V-tail on a carbon boom.</figcaption></figure><figure><div class="plate"><picture><source type="image/webp" srcset="img/uav_layup_c-640.webp 640w, img/uav_layup_c.webp 1190w" sizes="(max-width:600px) 100vw, 34vw"><img src="img/uav_layup_c.jpg" alt="Fiberglass layup in progress: resin being brushed onto glass cloth over the foam wing core on a workbench, hands in gloves" width="1190" height="876" loading="lazy" decoding="async"></picture></div><figcaption>Build: fiberglass skin laid up over the hot-wire foam wing core.</figcaption></figure></div>
- <div class="cols"><div class="rec"><dl class="sum"><dt>Goal</dt><dd>A 180 cm V-tail that flies GPS missions and eventually lands itself.</dd><dt>My role</dt><dd>Solo: airframe, composite wing, powertrain testing and INAV setup.</dd><dt>Result</dt><dd>Flew a full autonomous Return-to-Home; root-caused the later crash. The fuselage is being rebuilt.</dd></dl><ul class="key"><li><b>Wing.</b> Built a high-lift S1221 wing to carry the autonomy hardware: hot-wire foam cores, carbon spar, fiberglass skin.</li><li><b>Balance.</b> Moved the CG forward by replacing a 250 g printed tail with a Depron V-tail.</li><li><b>Roll drift.</b> Fixed a roll drift by tracing it to a heavy wing panel and GPS placement, then rebalancing.</li><li><b>Failure.</b> Root-caused the crash to a failed glue repair on the tail mount. Lesson: never field-fix a primary structural joint. <a href="#lessons">Failure report</a></li></ul><p class="used"><b>Tools</b>Hot-wire cutting · Fiberglass layup · 3D printing · Thrust testing · INAV</p></div><div class="ev"><div class="box">
-  <h3>Thrust stand: static thrust at ~50% throttle (g)</h3>
-  <div class="tchart" id="tchart"></div>
-  <p class="note">Estimates from my test stand at about 50% throttle. 7×3.5×3 prop: about 690 g on 3S, 1,010 g on 4S. 9×4.7×2 prop: about 930 g on 3S, 995 g on 4S. 8×6×2 prop: about 600 g on 3S.</p>
- </div></div></div>
-</div></section>
-
-<section class="proj" id="lessons"><div class="wrap">
- <header class="ph"><span class="kick"><span class="n">Lessons</span><em>Failure reports</em>DBS-150 · Kestrel</span><h2>What went wrong</h2>
-  <p class="out">Two failures: the problem, how I found the cause, the fix and the lesson</p></header>
- <div class="fails">
-  <article class="box fail">
-   <span class="cn">DBS-150 · Project 03</span>
-   <h4>A 90 mm error in the master CAD</h4>
-   <dl class="sum">
-    <dt>Problem</dt><dd>At first light the telescope could not reach focus.</dd>
-    <dt>How I found it</dt><dd>Traced the miss to a 90 mm light-path error in the master CAD.</dd>
-    <dt>Fix</dt><dd>Corrected the light path in the master CAD.</dd>
-    <dt class="l">Lesson</dt><dd class="l">Check the light path in the master CAD against the real optics before building from it.</dd>
+  <div>
+   <h3>Skills</h3>
+   <dl>
+    <dt>CAD</dt><dd>SolidWorks, Autodesk Fusion, Onshape, AutoCAD, GD&amp;T and tolerance drawings</dd>
+    <dt>Simulation</dt><dd>SolidWorks FEA, Fusion Simulation, ANSYS Fluent and Mechanical, CalculiX, plus 9 Ansys Learning Tracks</dd>
+    <dt>Build and test</dt><dd>3D printing (PETG-CF, PC, PLA), composite layup, hot-wire cutting, thrust and wind tunnel testing, autocollimation</dd>
+    <dt>Code</dt><dd>Python, MATLAB, C/C++ (Arduino, OnStep), Java</dd>
    </dl>
-  </article>
-  <article class="box fail">
-   <span class="cn">Kestrel · Project 05</span>
-   <h4>A glue repair on the tail mount</h4>
-   <dl class="sum">
-    <dt>Problem</dt><dd>After a full autonomous Return-to-Home, Kestrel crashed on a later flight.</dd>
-    <dt>How I found it</dt><dd>Root-caused the crash to a temporary glue repair on the tail mount that failed.</dd>
-    <dt>Fix</dt><dd>In progress: rebuilding a stronger fuselage that seats the carbon tail boom further into the body.</dd>
-    <dt class="l">Lesson</dt><dd class="l">Never field-fix a primary structural joint.</dd>
-   </dl>
-  </article>
+  </div>
  </div>
-</div></section>
+</section>
 
-<section class="proj" id="drawings" hidden><div class="wrap">
- <header class="ph"><span class="kick"><span class="n">Drawings</span><em>Documentation</em>One sheet per project</span><h2>Engineering drawings</h2>
-  <p class="out">Select a sheet to open it full size</p></header>
- <div class="dwgs" id="dwg-grid"></div>
-</div></section>
-
-<section class="proj" id="astro"><div class="wrap">
- <header class="ph"><span class="kick"><span class="n">06</span><em>Results</em>Imaged with DBS-114 and DBS-150</span><h2>Astrophotography</h2>
-  <p class="out">What the telescopes and mount produce: deep-sky images with up to 72 hours of integration per target</p></header>
- <div class="astro" id="astro-grid"></div>
- <noscript><p class="note">The image gallery needs JavaScript. The images are in the PDF portfolio linked at the top of this page.</p></noscript>
-</div></section>
-
-<section class="proj" id="teams"><div class="wrap">
- <header class="ph"><div class="pt"><span class="kick"><span class="n">07</span>Princeton student teams</span><h2>Engineering teams</h2></div></header>
- <div class="teams">
-  <div><h4>IREC rocketry</h4><p>Aerodynamics &amp; airbrake sub-team</p><ul><li>ANSYS CFD on deployable airbrake geometries for apogee control.</li><li>Validated trajectories from post-flight avionics telemetry.</li></ul></div>
-  <div><h4>Aero Princeton</h4><p>AIAA Design/Build/Fly · lead pilot, aero testing</p><ul><li>Low-Reynolds-number wind tunnel tests to calibrate flight-sim models.</li><li>Lead test pilot, feeding handling data back into the airframe.</li></ul></div>
-  <div><h4>Princeton Racing Electric</h4><p>Composites &amp; aerodynamics sub-team</p><ul><li>Fabricated and inspected carbon fiber composite parts.</li><li>Modeled aerodynamic components in Fusion 360.</li></ul></div>
- </div>
- <div class="tools">
-  <div><h3>CAD &amp; simulation</h3><p>SolidWorks (CAD &amp; FEA), Autodesk Fusion (CAD &amp; Simulation), AutoCAD, Onshape, ANSYS Fluent &amp; Mechanical, CalculiX, RealFlight Evolution</p></div>
-  <div><h3>Code &amp; firmware</h3><p>C/C++ (Arduino, OnStep), Python, MATLAB, Java; INAV configuration</p></div>
-  <div><h3>Build &amp; test</h3><p>3D printing (PETG-CF, ABS-CF, PC, PLA), composite layup, hot-wire cutting, CNC drawings, thrust and wind tunnel testing, autocollimation</p></div>
-  <div><h3>Imaging</h3><p>PixInsight, NINA, PHD2, Siril</p></div>
-  <div class="train"><h3>Ansys Learning Tracks · 9 completed</h3><ul><li>Aero Elasticity</li><li>Fundamentals of Compressible Flows</li><li>Getting Started with Ansys Fluent: Basics</li><li>Fundamentals of Optics</li><li>Foundations in Linear Dynamics of Structures</li><li>Foundations in Stress Analysis of Structures</li><li>Foundations of Heat Transfer in Structures</li><li>Mechanics of FRP Composite Structures</li><li>Elastic Stability of Structures</li></ul></div>
- </div>
- <div class="cta" id="contact">
-  <div><h2>Let's talk</h2><p>Open to Summer 2027 and off-cycle aerospace, mechanical and hardware internships.</p></div>
-  <div class="contact"><a class="btn main" href="mailto:iamhappydaniel@gmail.com">iamhappydaniel@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/daniel-yoo-princeton">linkedin.com/in/daniel-yoo-princeton</a><a class="btn" href="Daniel_Yoo_Portfolio.pdf" download>Download PDF</a></div>
- </div>
-</div></section>
 </main>
+
+<footer>
+ <p>Daniel Yoo · Updated December 2026</p>
+ <p class="links">
+  <a href="mailto:iamhappydaniel@gmail.com">iamhappydaniel@gmail.com</a>
+  <a href="https://www.linkedin.com/in/daniel-yoo-princeton">LinkedIn</a>
+  <a href="Daniel_Yoo_Resume.pdf">Résumé (PDF)</a>
+  <a href="Daniel_Yoo_Portfolio.pdf">Portfolio (PDF)</a>
+ </p>
+</footer>
+
+</div>
 </body>
 </html>
