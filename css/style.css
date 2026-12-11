@@ -60,7 +60,9 @@ h1{font-size:40px;font-weight:700;letter-spacing:-.01em}
 model-viewer{width:100%;height:100%;background:#fff}
 
 /* astro row */
-.astro{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.astro{display:grid;grid-template-columns:repeat(3,1fr);gap:16px 14px}
+.astro .big{grid-column:1/-1}
+.astro .big a{aspect-ratio:21/9}
 .astro figure{margin:0}
 .astro a{display:block;aspect-ratio:16/9;overflow:hidden;border-radius:4px;background:#000}
 .astro img{width:100%;height:100%;object-fit:cover}
@@ -82,6 +84,7 @@ footer .links{margin-top:6px}
  .pics,.cols{grid-template-columns:1fr}
  .pics{gap:18px}
  .astro{grid-template-columns:1fr 1fr}
+ .astro .big a{aspect-ratio:16/9}
  .two{grid-template-columns:1fr}
  h1{font-size:34px}
  .top{align-items:flex-start}
