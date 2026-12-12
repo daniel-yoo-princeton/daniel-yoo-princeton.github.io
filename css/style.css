@@ -84,7 +84,7 @@ model-viewer{width:100%;height:100%;background:#fff}
 footer{padding:28px 0 48px;font-size:15px}
 footer .links{margin-top:6px}
 
-@media (max-width:820px){
+@media screen and (max-width:820px){
  .pics,.cols{grid-template-columns:1fr}
  .pics{gap:18px}
  .astro{grid-template-columns:1fr 1fr}
@@ -94,15 +94,10 @@ footer .links{margin-top:6px}
  .top{align-items:flex-start}
 }
 
-@media print{
- @page{size:letter;margin:12mm}
- body{font-size:11pt}
- .jump,.mvbtn{display:none}
- .proj{break-inside:avoid-page;padding:18px 0}
- a{color:var(--ink);text-decoration:none}
-}
+/* Print-only pieces (PDF cover, printed URLs) stay hidden on screen. */
+.pon,.pin{display:none}
 .pics.n2{grid-template-columns:repeat(2,1fr)}
-@media (max-width:820px){.pics.n2{grid-template-columns:1fr}}
+@media screen and (max-width:820px){.pics.n2{grid-template-columns:1fr}}
 .pics.n2 .ph{aspect-ratio:16/9}
 .pics.n2 .ph.cad img{object-fit:cover}
 
@@ -119,3 +114,62 @@ footer .links{margin-top:6px}
 .pics .ph.wr{background:#fff;border:1px solid var(--line)}
 .pics .ph.wr img{object-fit:contain}
 .pics .ph.wr.g{background:#e2e6ec;border-color:#e2e6ec}
+
+/* PDF portfolio: landscape letter, a cover, then one project per page.
+   Landscape keeps the page wider than the 820px phone breakpoint, so the
+   desktop grids print instead of the single phone column. */
+@media print{
+ @page{size:letter landscape;margin:.4in .45in .45in;
+  @bottom-left{content:"Daniel Yoo · Engineering Portfolio";font:8pt var(--font);color:#666c75}
+  @bottom-right{content:counter(page) " / " counter(pages);font:8pt var(--font);color:#666c75}}
+ @page:first{@bottom-left{content:none}@bottom-right{content:none}}
+ html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ body{font-size:9.5pt;line-height:1.42}
+ .wrap{max-width:none;padding:0}
+ .jump,.mvbtn,.noprint,footer{display:none!important}
+ .pin{display:inline}
+ a{color:var(--ink);text-decoration:none}
+
+ /* cover */
+ header{height:7.3in;display:flex;flex-direction:column}
+ .top{padding:0 0 14px;align-items:flex-end}
+ h1{font-size:34pt}
+ .sub{font-size:12.5pt}
+ .links{flex-direction:column;align-items:flex-end;gap:2px;font-size:10pt}
+ .seek{font-size:11pt;max-width:none;margin:14px 0 0}
+ .pcover{display:grid;grid-template-columns:3.3in 1fr;gap:28px;flex:1;min-height:0;margin-top:22px}
+ .pcover h3{font-size:11pt;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin-bottom:10px}
+ .toc{list-style:none;margin:0;padding:0}
+ .toc li{position:relative;padding:8px 26px 8px 0;border-bottom:1px solid var(--line);color:var(--mute);font-size:9.5pt}
+ .toc b{display:block;color:var(--ink);font-size:11pt}
+ .toc i{position:absolute;right:0;top:9px;font-style:normal;color:var(--ink);font-weight:700}
+ .collage{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:8px;min-height:0}
+ .collage img{width:100%;height:100%;min-height:0;object-fit:cover;border-radius:4px}
+
+ /* project pages */
+ .proj{break-before:page;break-inside:avoid;padding:0;border:0}
+ .proj h2{font-size:16pt;padding:6px 12px}
+ .meta{max-width:none;margin:8px 0 12px;font-size:9pt}
+ .pics{gap:12px;margin-bottom:14px}
+ .pics figcaption{font-size:8pt;margin-top:4px}
+ .cols{grid-template-columns:1fr 1.55fr 1fr;gap:22px}
+ .cols h3{font-size:10pt;margin-bottom:4px}
+ .cols ul{padding-left:15px}
+ .cols li{margin-bottom:3px}
+ .miss{max-width:none;margin-top:12px;padding:8px 12px;font-size:9pt}
+ .chart p,.chart b,.chart .t{font-size:8.5pt}
+
+ /* gallery: Veil fills a 2x2 block, the other 12 fill four columns */
+ #images .astro{grid-template-columns:repeat(4,1fr);gap:8px 12px}
+ #images .astro .big{grid-column:1/3;grid-row:1/3;display:flex;flex-direction:column}
+ #images .astro .im{aspect-ratio:auto;height:1.25in}
+ #images .astro .big .im{flex:1;height:auto;min-height:0}
+ #images .astro figcaption{font-size:7.5pt;margin-top:3px;line-height:1.3}
+
+ /* teams + skills */
+ .two{gap:36px}
+ .two li{margin-bottom:5px}
+ .two dd{margin-bottom:6px}
+ .teamfig{max-width:2.6in}
+ .teamfig figcaption{font-size:8pt}
+}
